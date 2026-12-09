@@ -116,16 +116,20 @@ def download_image(photo_url, msg_id):
     return photo_url
 
 def extract_price(text):
-    m = re.search(r'(?:sotuv\s*narxi?|narxi?)\s*[:\-]?\s*(\d+(?:[.,]\d+)?\s*(?:\$|usd|so[\'’`]?m)?)', text, re.I)
+    number = r'(\d{1,3}(?:[^\S\r\n]+\d{3})+(?!\d)(?:[.,]\d+)?|\d+(?:[.,]\d+)?)'
+    currency = r"(?:\$|usd\b|so['’‘`ʻʼ]?m\b)"
+    m = re.search(rf'\b(?:sotuv\s+)?narxi?\s*[:\-]?\s*{number}(\s*{currency})?', text, re.I)
     if not m:
-        m = re.search(r'(\d+(?:[.,]\d+)?\s*(?:\$|usd))', text, re.I)
-    if m:
-        val = m.group(1).strip()
-        val = val.replace('.00', '').replace(',00', '')
-        if not val.endswith('$') and 'usd' not in val.lower() and 'som' not in val.lower():
-            val += '$'
-        return val
-    return ''
+        m = re.search(rf'{number}(\s*(?:\$|usd\b))', text, re.I)
+    if not m:
+        return ''
+
+    amount = re.sub(r'[.,]00$', '', m.group(1))
+    suffix = m.group(2) or '$'
+    groups = amount.split()
+    if len(groups) > 1:
+        return ''.join(groups) + suffix.lstrip()
+    return amount + suffix
 
 def parse_posts(messages):
     products = []
@@ -154,7 +158,9 @@ def parse_posts(messages):
         battery = f"{bat_match.group(1)}%" if bat_match else ""
 
         # Rang
-        color_match = re.search(r'rangi?\s*[:\-]?\s*([a-zA-Zа-яА-ЯёЁ\s]+)', text, re.I)
+        color_match = re.search(
+            r"\brangi?\s*[:\-]?\s*([a-zа-яёўқғҳ0-9 \t'’‘`ʻʼ/\-]+)", text, re.I
+        )
         color = color_match.group(1).strip() if color_match else ""
 
         # Holati
