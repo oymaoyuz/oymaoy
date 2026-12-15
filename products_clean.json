@@ -1,5 +1,31 @@
 [
   {
+    "id": "500",
+    "model": "iPhone 14 Pro Max",
+    "memory": "256GB",
+    "battery": "86%",
+    "color": "To'q binafsha",
+    "condition": "86%",
+    "price": "600 $",
+    "is_sold": false,
+    "photo": "https://cdn4.telesco.pe/file/EwwiPnpVOpO9igh6g5mlqIjItjT-un6JSQ5kHo6VfaXzezmjSFFAhxDkvRVYq5AC9BtCpXRqBEp0hy3KjlGKIEv2-9aTXsYSQG43UYSwsulmk4eZKo6aLXXZwErndCHnEgGiAGqDfEAsJnzMXXiJkQA_w-PyhxderhLRv5850fP98xfxwj0RsHPUsieKHP6BrjEnbuTQ3vjJJj4bMKuoKxatdoK0CmVHOmCTXARYBSOlwY3knW89RSvyVDXO8D97votti5VoCfO-si40c-lkCnBvyaH_Ow-_gj5eX5fCifp2jVOblbCSxB6vbOLYWuUJtr2wjcXlEVA9Hwb181vwEQ.jpg",
+    "local_photo": "images/500.jpg",
+    "raw_text": "📱\n \niPhone 14 Pro Max\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n86%\n🎨\n Rangi: \nTo'q binafsha\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n600 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
+  },
+  {
+    "id": "499",
+    "model": "iPhone 17 Pro",
+    "memory": "256GB",
+    "battery": "92%",
+    "color": "Silver",
+    "condition": "92%",
+    "price": "1180$",
+    "is_sold": false,
+    "photo": "https://cdn4.telesco.pe/file/DiQAQQwpTuhxg6ZY-l1mZa-q4WPSdpg40OKcxmX6SILn2FA9Cf_uIOmEobCRpVTpbWQ_UBXhUMrpDmW6m5rTMf3WYwjR2fh4LZCV5MkanusDX-DOyv6tBtsZEJPzxIQMFFRMbblN8GE1uzJAilHYSkzQC5VkuQFWkactSBLGVJ9x9SW1ZiQVfhuT5vQBJF9c3T4K1gTphsQ61lOGS_2AWC7oXEDuo0-E7YnaawA7bTIdhBiKAX-ukKqC7Qr3_IC0xyJF15wEEbjgNCv7cgN4XJwFDQTThEORwz_6d5Re81QCAfJCMVbuKBjSfNc0LHcdInxxNaUFRsF_3eGmD6kNzA.jpg",
+    "local_photo": "images/499.jpg",
+    "raw_text": "📱\n \niPhone 17 Pro\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n92%\n🎨\n Rangi: \nSilver\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n1 180 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
+  },
+  {
     "id": "498",
     "model": "iPhone 16 Pro Max",
     "memory": "256GB",
@@ -8,7 +34,7 @@
     "condition": "89%",
     "price": "950 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/Bs8W_uqD24LwuC3y7WlXOUfVMaAXdfsl4tNO8km0YzR_mCbLe3RpE3Uy9V3ksL9Ohllb3jRSd4pWNyJx1X9YJqhfJrKW0Ltre_p3VsCWr1q2HHQWdoS6GSFe_P8MXhBBOak6W_gz_j1L-IHCAG2VDs-9lDdChRA2B_IcN-uSJw8KHQvzUBp40vhER6-pn845ex6qGDCpW-k2xqYoZMSGxu-9d9w8MoQtQk0yyJtQIqVxVl-ePKyEnw434rQ2GrZUeGY7Nb-E1t1VCfoAzBMrnM9nyVzsdLwvzZbba896vzbFkEzHKKMSq_I-PZgix6h368ovIvX06qoeBnGZt0R13Q.jpg",
+    "photo": "https://cdn4.telesco.pe/file/Gs12-UqW9QPB3Kx4z7EA3_uxXgjgBNp3ZYMJFT03jWuYJOmsF0PKf5fVHFzMAk2fYVMxLMzt4ms4uh6pAb3WlJxaS2hQSgj0xyWNMAf68WpjVPUWK66phx3lopPxcp8PLYnzQ9q8xsP2LD3dPcurK9U3PQ60wOdqi82P7Br7dLdKgXfrG5U5bPc2WDUlOFE-2xGcW6EZQ3Y8obRK9R1kuhgJdKR2fastFukqk7INk3ZS7fuzx5Ci0Z_Yhgj52T7iyLzfc43BoHmFLdPr83wOahfiXA8iB_xqr-eOcneHYnulr6MHqw-p-QpI4qYc7ftU7-0sPQNEmD_AjVMiI4s5vw.jpg",
     "local_photo": "images/498.jpg",
     "raw_text": "📱\n \niPhone 16 Pro Max\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n89%\n🎨\n Rangi: \nDesert\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n950 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -19,11 +45,11 @@
     "battery": "87%",
     "color": "Desert",
     "condition": "87%",
-    "price": "750 $",
-    "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/kqoi_zTPBVx6JdmooH7ck0pCmGwEasQViwmBHKESc5KRUdS2Dx9o5ceAWzDiSgNuB5NvN75e91jNNEYwBVRiAMGst5jvd7qVmWH6FMvMAT8qmzfeWAUpxEaQoSSRwmPwqDwqNb4OobyvNqAvsukP7xTAXsPqO-oZg14rftoi8fa0EXC8Z2qUNHB1M92x4xL4ctLa_3MN9AwlPxibScKjXcXEBwPrAVfirfCORDYGn0Ae98lQFXmd_onfQm5tiO3p57yRKBga-b2kj-Y-YI5z4OSNwCEzj_d5UQwL3TNiZ7CTEy_hM4sVITiN09eqgihwy8MGDTJwcKT2UCOfTIydqg.jpg",
-    "local_photo": "images/497.jpg",
-    "raw_text": "📱\n \niPhone 16 Pro\n💾\n Xotirasi: \n128GB\n🔋\n Batareya holati: \n87%\n🎨\n Rangi: \nDesert\n📦\n Karobkasi: \nBor\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n750 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
+    "price": "730 $",
+    "is_sold": true,
+    "photo": "https://cdn4.telesco.pe/file/vg2YaOPh32E7VNdnveku2HNFOS0ujaRYiLb81AQjQJ4PuqtqDI32wzKVMHXn36NayInAsjQpUVbiPShlPYIbecPsWpPQORqzwuwuOAL8Dh_viAnQkj_0Oethp1QnR1fm_GORoBYYpiHCkQMFgkl45KtITZ632vKB9gaA8RwO7WbL6GHZuWeAOf7mUFY_Lc78GO79Rby2YhagnjNHQ5F_2yH-feI5XaeKSzy0RKriePsqhzfAfqNNvmxEespqksE4whuD3P3MRAv7C5wGmnWpsXVd05rQ0f0kouzCMi4L5KLcqXtcHPrKCidjY9AG4Rt-RV1iXVXk-YNNhncEdL-yDQ.jpg",
+    "local_photo": "",
+    "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 16 Pro\n💾\n Xotirasi: \n128GB\n🔋\n Batareya holati: \n87%\n🎨\n Rangi: \nDesert\n📦\n Karobkasi: \nBor\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n730 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
   {
     "id": "496",
@@ -34,7 +60,7 @@
     "condition": "72%",
     "price": "510 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/B4SpLEF5eXTC47vB_-j7xKtQeqF4dTD4hjQPJsVAsV2sYxbiakaPOrriTJ-fX6r1Jp67CuHXPXfdaySq9hXHhwpTiTLnFf_gp_mqJ0ae7LgMcEfxhW27KrKfRkk8UtfM-yEJeu94epK2lsvsTtID6-Q0R3alDzXAJLsjN5xm1PAA_sZCLhxhad1P2m7TXNlesUzgZPYfUTHQmVlVmwKu8_JqoLG5D-OZWZ3h4AYXnbmOhCINKeI_v4WPcqHSlpvf8J8u4gT01dsHrSXiz7AjsE4m11Z-eqCvDLvdxn4yWKdT9Qse1w5BEp29TnB-A-mHbKPmOTep1-oNx9DcSVOAtg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/C3HL7rCxIg_1tc4vane1qdbBgUdFrK1oRV7rezkkZVvkFe4_9PeJfcDjgnTkeroG8oqeWPpUy17Z62t0Yb0UKIWbA_y0EcPybWqTsrqZ-slsXNnYGZfp7zHbFeJtxMlFRW8UI-CgO9-35Fq8L3lqCcTBlSh3UDoG-esWMTZgRQM0Lyx7QmR_qgX1E0Upul_7UI4MfoGRkbzPb0AsQRzZlBhtrTdmJw1rvahBeR_5p_ykrrXNH6irJtbg_bzG3i3YyiPEW7iEOD3P72jLsie0YIwtVgaYPjlBimpgUtAfNhMayb5i2tQqPmIn72ouEo3vQ1A8t1zNc2xw2fSP85jZ6g.jpg",
     "local_photo": "images/496.jpg",
     "raw_text": "📱\n \niPhone 13 Pro Max\n💾\n Xotirasi: \n128GB\n🔋\n Batareya holati: \n72%\n🎨\n Rangi: \nHavorang\n📦\n Karobkasi: \nBor\n✨\n Holati: \nO'rtacha\n💰\n Sotuv narxi: \n510 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -47,7 +73,7 @@
     "condition": "77%",
     "price": "550 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/lgfuFi7TBR7i0alNzdT2a1u_kzuy0kQeTh0OT4xX998RMtSPGFaXcOofcUrXJp9iUzXP4eF_4_EUbe5f48i5hXikk_Xb8BMltSLu7_5P7gETve_MsvttUDCMBBYdNv5v70lw85wMYsRWwqbmk6lDxDzz7rGZWRcNvcsdSn7PBExCgFPsVR9YC8itEfw8wcKE-zCNgecDtDq_TduiNTNBFLkE7-d3RJ4g-kIoYrn8nwqCDTE8cLTnFq-0hNvfugZqJ-ChVSYyd5xtDtwyya5Vt5e-kytwWHjH8nRKIo8arUYETZ8cyXUOJKhgr1YuO5hvyfaCN23b7gDctKYnWT8O_w.jpg",
+    "photo": "https://cdn4.telesco.pe/file/e03IhEtzYraQolKaEbpJX3zhXEvhbvAkj2Rm0m9ek144etGV9W_fk0RU4gcFMfnphccpTWS4AegaCMBDihLPvOe1Bgt91C3-GKTrWkGcHWK_39b937mlBcruLzfdKnCTRu6NkLcYxJKnbbCdho1qYvVPkFGaiKhM3bVrMwbfMi6OiDlbgrt5EwNuwV29HLnifXZ14ehvFrRHOfEgxIscq5d4buTF3IHO0oR5YBqbNrcvrlKcy3VKVyteXBZWvZwPyXPFjBNNn-fixhntdE29faEkk2AKiXjOAZGLFy4-rCoB-1BS7J5GTAs4_wqssWF7hQ__-sXbSPN5qvoOHeeffw.jpg",
     "local_photo": "images/495.jpg",
     "raw_text": "📱\n \niPhone 14 Pro Max\n💾\n Xotirasi: \n128GB\n🔋\n Batareya holati: \n77%\n🎨\n Rangi: \nQora\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n550 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -60,7 +86,7 @@
     "condition": "78%",
     "price": "680 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/MB72qVLYsALXCTzBbqnmTlXclKZv0cvcv0B-nFEJUink20V9HMpz1fYU7usnCFJQCbZFknKW32gheRGRisngmtArETNMem1kMjdQwTZvBb1KCk6dV412kYfjCc6Oh7vzlpRFn1I-LCv28SJPkmw0xfQVsTrwy5116CJsxtaJwjhhYU3wc0A2obe7GHVY9wHcPZ519LRjMXp_vMAl0eB-mVLOKobfpV5CGsXdFeV-LUv5Y8wPYqdAxND0UzxWv3qxDvHqRACQsLQoQdopFxO6Am5-87OYnQVutXTc9kJ6VY6RueBAlG5khrFWUAYnRMTq-_ZLCbuuyJ1DxBm58A9rIg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/GeOyX7XY-NS8mtULnlru6pMxg4lDvXjuKcibKDmkg_4ZmC9knh1vopk4wYA2iAwnRjlqTh10pgsGjirwPJB6DaKC2RJYMPjAnAbRqb28RyQTRQAmjGPvH-T9oKirsSVasT5i2Vf74mP8_yusHFg3pG4znh4vsqYTFYsaRBoyULqUMFZzZ-8izZ3wNCNv-DF1T7fsGgQoZCtfcx0TlFaEJcE6kve32KS0d4lTUSAkarH_Q1acYc4ZTzurGj02jHHZT3GV_mWKSDvPWloHeLfMVoG2PTmhgb2UlzADvDh6MtW2qLHVPFk1oOADhPWNRN_sId29qm2ks938eNIZTKAqhQ.jpg",
     "local_photo": "images/494.jpg",
     "raw_text": "📱\n \niPhone 15 Pro\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n78%\n🎨\n Rangi: \nTitan\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n680 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -73,7 +99,7 @@
     "condition": "100%",
     "price": "1320$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/eHmAiCuPk7Ugs3CjrfG-E1yZYis9Bf5Tpsd_mRwEUIPIb73kzRdu_zNQxSXOVDNDl0HvlzHZ2PHt64ax7GEGJq4GqVEeuslgNubnR86SrbXy0ZmKcqzyZxddESPAt2Vp5p6cDpF_I9d8w3UOy9HfqM_aKsssnsNTxAX9oE58MUJeEczckQp1xwyJMFxxkrwL7MNQLgaX_xxO79L-cu0GGiAWKjuHBJXnPgy9Levb7S0HoIog5myE_N1xFSMksFbQyrCCIkNUYEdEjsnsEAkKpmqrAVEQuWt8br77UPoYJjSNCJUsPRZjVtEzDmkCEeNs35pYO-l3vL-rP37yibqmBw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/qQgm4SJpzQHYHfQSEpxzf2N7iU2DVLJisNGiBjSD4I1r27JPbR5V1G8krmO586Xzbndo595ulZLGdfRqzn_PvE-vLZ9myvNosMRsg_39Bw9j0dsYLrFPfT3WXnFC-KlnbOqJOSKDiM8GNFKufSvNuys-KrDJFoC0KFVN9KYvfqgLHdgnZmCLN20599fa6rV4HxCdzp4KHP8mkmtCvadENIBAvHR1bs2LCITdeuZlT0R-BFTFoJKW6c6zlrf9SBPw6Y9VuX2blJYPnlRBeXGHfAFyVC-J3ng1jNIOzARAYPzSHUc5u_P-ZJ9Yi3fSNMkGn_Y1PyA9lf_DWFlZgVXEEQ.jpg",
     "local_photo": "images/493.jpg",
     "raw_text": "📱\n \niPhone 17 Pro Max\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n100%\n🎨\n Rangi: \nSilver\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n1 320 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -86,7 +112,7 @@
     "condition": "93%",
     "price": "860 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/DZ3y4RWAb-DNm7BkVntnaPMvfM363vrfXQ9Bwq5uJ6LK_13spIjXbHtypY0RirXlStcK6PGHmUv8_SJjnmlUcQ_EYeH9Y4tz5TvWjAobdBH5FSGHrxTu46nKt9Bb7kUmxiqpWrhFErKlwCw_C22eEhrz5pxwuBvImx2hz4-b4JC_iwArhy6XGPTkuXGyFex4AsF6oxvhDgy7O6L1ttmBqdwTcsYm9aS0kzO6VCQzlyLlyI32jz2U3geDEXdUFFro9TtG_i13Y2Y5KMS-gFlV1JgcIuyhqbO7kbq0Tiwx8ZzNKvuttpqhYJN8FKxW1YPHlf0-UFKu2F4QnomkQJvzhg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/UXvLTWW0O2zNfqOTRwFCBx79lk7-Fxm9YyHi8gecnCt4KNfKfM9gHvTGAE_w5CPUEXqXTJpmf2aQT8yJaYZByiP6ro7EZVCEnRSMzbXRgTiXazmeV1NBxFyDsw9Z1b3vAwWIyC8ncHP-O_UydAtujzoVcwsShlxGOV1EyR9XFrF5tH1QSFHJe_NI6SozMFDEd-nRJQCKAVcBifxQS1yFRIT2dL7gj0qxNitwo9cV5JEWPsIUb-_azx-NmYgaNM8vdCnIZuv5wu4B3wXZht4nMGkZW9LMlW6h_Xte0QeFgNtuBIDTud_e_ZuSNFUjgSJn_ZjMdEi8zaP0FiHROxza9A.jpg",
     "local_photo": "images/491.jpg",
     "raw_text": "📱\n \niPhone 17\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n93%\n🎨\n Rangi: \nLavanda\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n860 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -99,7 +125,7 @@
     "condition": "78%",
     "price": "680 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/QLO75tN8HixJvtet_s-XzmS4pOjvEb1FuZSsdDDZzBGyMx8ixHjSZCZxU9bGHPd5XyxOvb6NeSce1HbR2ejShfSEPPYEgproi71J7yXnTd-gPo7cpu_ntzkqJHuqcg3W5xr6ifm-GsVgCYxLbdxdVkdcspLSuzFtRvjS2ZshTIe4tirwKq48nXmmvjh0TyABnjTlo85cnCZAhGFa00uzb3CwhRaIBgHASkeumZtMkeNCLXwf0oC_WIi3Mpv_sf_AAbc4yjFGAOmiQarr6qnRWkcY4orkTqRMR6iVoVKC99_Zn2dn7tNewrfZOoz37JsWRYuqy-SaHKpVZE-1-_2yVQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/q1FZ8rtUSk4Xm1tFGGu1lJcDjreZJ8OjGFQmBgChFQBa7ifaAsEbo3zlQ-YZsXDPTGQfEej8HPKs8H7zUASxy62lcQYB0nHBIvTZLswq5EkznJzD_TbFhG7mzC1_B31_XFuu7yw76o_j2jP38_fjAjaKtt7JQT8hiyqeIDo4_Hv6FvDgCgpTQTkrUu8bjxdkmVF4-Wetarmw45pIP4C_qr0aT2w_0tLAa8bTlNsobhh6q-B2nt48dcoB8GvEcPBIhatqL7nkqoOKxGhbS3lHEa3E6dr4MTNG6xgp2nI05s28Nktgfj3pJTKsycU2G66DMf_rz_anH_Rzbu4H0wVGmg.jpg",
     "local_photo": "images/490.jpg",
     "raw_text": "📱\n \niPhone 15 Pro\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n78%\n🎨\n Rangi: \nQora\n📦\n Karobkasi: \nBor\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n680 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -151,7 +177,7 @@
     "condition": "90%",
     "price": "550 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/XPx0kcJpl_7JRBWV3ssw5J9KSdG-vhg-kOKHkWpoOz0e8_zVtwXAcZ2sCQ3d5X4jxY3WKiFhduNxwLbVYkqOC03hTlLJmEmzkBA1LSpECh40ZYD5hHZPFNX6JgD63AKucnM1FpXayqbL2sgsLTn84Rf78sXSOag3c6vPXER8uvMgTfAj61h7UN1J9S-LQuCmJdx2KAJXtWSzTSD64waJ4Au39Wn_FU61TLz6fLaQ031FrqbeNrRLqI0GsfNaq67CXiDQBVGFmC0cKYq3lR0721Mg9ICaQQn4T7oqEdd6x5Phz7D8WMzrj5qORTrOg6WQRDnHknuayl9sc-A4o5LMXg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/NTiFZcP0VMTi3iRINU09azBEygV0UZZ7PhCc_gSVi1vVNJX2aWrErbWr8hHzXbWDNtZY2yJjZOKFYKsWRBFyBHgtfZCZrvEpKsecc4BbhCK-Ile7hSPsQeBtdSYm3c32lGOdaSSZxPvNydcG-q4ugxnJtsBusaWReMri-3klDzTFRyJ_dip7pAd52U-BTycmXPu65TrRjxkCpym0AW7rnLiim2qP6sxFOrZ1DmjK7OWRwANd8VoCIzCk0RvSDSV1OYfkv0YFnLkuUNeLv6ShFZVyBCIAUawHfmmh7T6KWzQi8o3XKIbNS58meMP-dKRSZnArTppf_0UCrL0HbCiguw.jpg",
     "local_photo": "images/486.jpg",
     "raw_text": "📱\n \niPhone 14 Pro Max\n💾\n Xotirasi: \n128GB\n🔋\n Batareya holati: \n90%\n🎨\n Rangi: \nQora\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n550 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -164,7 +190,7 @@
     "condition": "83%",
     "price": "700 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/hmQQgYL1_qQoFPe87m7FEN1ab_sMGbLz3mnA6zdgZACF5oSiMq3JLrsxSdFS05jm9S4a-140J-0gT5wapVDJvMaGLuwqX4toEeFUR7HOKg_ZqZzryRd5XqaNQ1VG51gz71igwZSwCBDiZU9ZVgivAPWkemj80RpsDqAIksdZDp9t6ftVqIG966fNRhfTN5CicS7o3dRklVSZ3CfwccoqFOs1KB-VWHDysZ4kpHTa_mUjd-l6ADyJGrWl0eaIuwWI5WV2LfV3pYuiTu6904AszB27gQQLhpYUv2ZSVirPljx0iJDtLUtPM3XMRjraWvbhEwfKZECIsHH3DLtAocZfaw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/LYcJ4C-LeVP7JM0gdl4t5qb8U1qZafpWB28KOrBk9KYTg1V_idxya7Gu8jikrOa0chDz9aJjVFc1qTR3wuBZVXvAr_VMia5ypGfEcpsMmDylthWSZ-CDqgds6vMQ0Ynio13wEyKzPu2is9c9dwlzSl4VKX_SMLkApNAgWttUcBdOnmBkGTVpsdlHnAetZMGfuNp9ws9XBRNvvu0ShdCDvOE-W_01wNiwOQ6xvtc2J1Y9tbj7kC0rWWnvMmi6LuEoorF5IZ--ftlnCSQ1neJ3tgqCOJnTgYX9rIAdn0Pg6JyEkMH565lkEs3naamZhr0rRBvMnAdTDcpFhLVvgMM30A.jpg",
     "local_photo": "images/485.jpg",
     "raw_text": "📱\n \niPhone 15 Pro Max\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n83%\n🎨\n Rangi: \nQora\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n700 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -177,7 +203,7 @@
     "condition": "77%",
     "price": "760 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/QRqxs_rWNt5Du9ZYZwuQdBLhOfC3uA-lrXMH0-MjhvOY4pxFccAUMWkCC0-_4kqyMZ6s_XLPoS0rIe7Dub3dtyUJcmjT2gAWYi6BASP-V8B9me_4IiXhZYT_FScF1jKvNBKW2tF41pDPlKyL9jTHN6xbK8AfERVO65-dQSdbqXDFh1hdDVLly-360Vagi2zwGBj8VQVNWVk2_eiXLH16hrWizwI7wlO4Z8T_YZv9XWSM7u7nagwMgdgWOKgVGLeNxnuCq6by7an5KxzYmj_KtTA8mcWkT86CDs-pYzNupVBfUV5yoAswb_wiiGbWVly97727hTUBSBu5zzFXyP5dYg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/BcR9sdpbuKyLHAVkT9nm4-Re7CU3OmLz2jtObMqoqq4OZBgKs9iro57ak66pbbsE3YfRZf3As8kk3qO7g4BZeH3ZSAQJqX52kFzjlo5U-TPpEvU7bVE83NBjRPktR_mUfC5ujdDUqGeC-dSHZ1qPZyCNxKmFjyWmAZum8DcWNxqCThberpLLjBCLdlxgtqWH8_y3ciRktr7qQ19wzTkKgVp_JWn5CJLYNB0X-PW_NIaHPIb6g0fF0jlFqhNwkBfxctderK0vqKGoJOuLKUkipIEBDQOu_vmwJNYRWB0qO0e0GjQm-hJoMQgCy0fxCi_jBr3PpBWj9LMggj6arND_IA.jpg",
     "local_photo": "images/484.jpg",
     "raw_text": "📱\n \niPhone 15 Pro Max\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n77%\n🎨\n Rangi: \nTitan\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n760 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -190,7 +216,7 @@
     "condition": "77%",
     "price": "660 $",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/SaRc-I1qN-qkOgg09OYZkCoyZZxVV9EmuQZ9T6zSS72HpX5BWHt78CL3fs__6NMTLaMApFQ7AR0sjKztR8OIsL8DVLcRPZEQw4drfCNIZdwkWNlN7RtqcWA9SpA8K86jZWkvdKjaIiMKK-ttpTQ6nhCpSVdQOasCgasD0QMeq479-lUJp48AlDCixt1eIwEADMJTkcV9-4n98xLFfZ_4akkfJ3U32CCh4EDF7YJgnoi6HwkCT45eEQ65nM1iPanXTI6ZEMkwg1hjWJO5Pd-9Sj5Lte2bURbP0jxoO-VMNzBN96pSKUP-609ndOFSVkvqVSoiweuRq-NJxvW1u88WDw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/ToohaS6B-pNrzy5rK47JJoJ0E9mz0Sm5Yikso4h4FP0z1GILMPKti0Evdw7wg_4fwXM9kMltXRqmPxYoTz1w5Tfk1NiFO7iLJZT5AglNtwKRsyytmD4rxdus79W7dxDcNYshv5eZ-FFPZg-Nh-uoyNZYpXmXuU5OQhFDO-4MAXmMhbxhasTTwoMsYwLdovUa5w1Ac4L0BZZKfVRyPFNfpu1bnaQqadbX-Z337GdhnDf0Kf0jNlvnsIJsPewKhjLe2gDOKlfHJxRvoAI68nQ9zi6rGpPYBAb05xh-MNCsR-fzw92c-IohVjlgpsDgz9H8hNUJar-DT3Sb2JNN5q-H9Q.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 15 Pro\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n77%\n🎨\n Rangi: \nKo'k\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n660 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -203,7 +229,7 @@
     "condition": "87%",
     "price": "770 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/md1xdi3fRaSLnE3ydFmiSSYNz6Swhez5MnVIz6-HyVuVlZ4iu5wiY4ywaLDG-70ShRbmLv3gKiswWnQyeOA8osh-9mM2TsbM0B9OOam-KA7dtbFi8glCi8nEFIhAPVQgRiyRrZPqKjphi6FLtXxqUPMDrxH4Dj2i_l8G-VqsK2tO6xZ1x95DMdgd5ClVtpVqOCCfeuNxLGaCUXBSAgwyqO86b-rHOfdfQp9hI3wsuZIFq6p_Q_iUb1s7Nb2tQsVVCWCopDBKUB48SblNjY0vaVF0aILJvfTXgPHijDEPXAVMz57bsDLL9bi4d2hYVxMiluj7PS0FQQ2nDa-wZm2KbA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/F1DkxSc8iIIVBnwv-7_6JojL6dD7P2mWLHsqQXSbUJZyoxS4LkqG8LEJYJnvBUGYOper60yM6autfTfwX_hMW3iLdD9LyzxptSqQ43I_tSC-x71x-cyO7AcFhOLWB4qpPRi--VXN7El6SzrIvq3DGmy42xdTN2ldr7bGaLWX40At4PG8zh5aIE7cFhKtHkh0FCRoeefpPfVaJU4lH63LsAedAxDlUkNh0dBpG9x0KpJjhjv9DFo3YFZtxFEoLv3XC54bXjJK94NOlnfqW7YeK89cM-Re3bhygK_XGciUQ1-9XFJCXZK6rPaT7Y1kdkaSk8604iT83kSMZNtumT_K3A.jpg",
     "local_photo": "images/482.jpg",
     "raw_text": "📱\n \niPhone 15 Pro Max\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n87%\n🎨\n Rangi: \nQora\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n770 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -216,7 +242,7 @@
     "condition": "95%",
     "price": "1260$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/aK9DZDRsNO6LKkpNISuoqsGgZsJltYkLyVcImQnBqIUchlz_k2O_CQ5bgtyKiWFuNb0RaHASRRbyJ4vuDQHmHuMSdHnoO9GLgWUi9Sq7wtNIfhTQMd8Mzryda3jZDfgVAR2T8wHDKNKWyBe09Kn3YlG-9Ysq9ZvyLlOes9k6-EAabdwcByBvWdxdn00_Kk5oqpEfg8t_62s7pMJUnk2YPwxXCsi6c5B8bIbKR6yP8jaduRtuJWIv3N9mtPcJCdmlOCqnwiB0EQrKD0gor4i6xhoUzgPedAAxVCcMREAWrgJQTxTQ7kaB6TLbndSpbVL0BiSwcWCywVwj4PsPX2GbZQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/Y96xcj1XJA1CLlEkGtQEhePaEEzLngMbfy9OemB1sdfxoTqPiO5Bl0cvg1T2W_OqT1UI-J_qXXMYISZXOke9nV6C1t77z_L039m6ClFIFuMd0eKlrwIMR2bqI4F6Lcc5bAN4FORv6IuKw9ysngqREa5wloEcljwS1PUqfWU4VXvHoGElipb4Njacahk65Is3tO2gy2udX-weAcDtD7gh0i33UDIoWrNn-utfvybYpAUPIqH8oqSz6rE-CEZj1qnSfPXa9Tk9A7z8Bkexzid9VxOoHxBOr9eKB2a0RvYD9kBcrP2VDOS5H-nW3OmIxFMnovs7pWuWX-nKZD4rL_4bvA.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 17 Pro Max\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n95%\n🎨\n Rangi: \nKumush\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n1 260 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -229,7 +255,7 @@
     "condition": "78%",
     "price": "600 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/XaRXnK8eZjeqUTz2Q55Nu0RFAbRIWwydWq1sm0M6OXIWIIMVWFMSOKf0eAVdjGsgFDvqN9kB_xYbHXWwid2vzUbC9TkNMBBMGmqiwk00fyzsIodd5K0QRt2JbCo3zY4zUc8Tuf0B-TSEo9Mq4nQkx5FmdsOg3VabD37icRHPq-cWfRzu1EKe08ZVYpe3aM2G-M79R0VHjzEDUXibXkZiOsl_2yHGHFuMKtg75yupAgxqDByRxqus5CpSr7fFriC9vBfA54vrEBZHk3sOh9xyEOOsxkxqIpOD05c2F-w9FsZOGXvEdlU8sV2guPEwLbkWZrMYbbfNpuVrdjm3sagyjA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/i2T5y-Yjiy9VsiDrmrBuLG1VMfFB90ytADiAJfrJOoy4AfxQRRqMe1hFt3A5Rm5vmaZCeFY5fpxNUOPhjgTqrEwejDk98ALQws4K5AHUBWQHCM2FQJEG44vXaV0Z4gZ00IFncq99MYbSHoqD6-SYpWJpvc9uRWEtPSiOzJI3DLINE4VDhL1erudWhpDrNx6JK475gAhpWWlMrusXUxU0pLuymaUT0vz6Ac0tXdrpwRFSBORedqQMqen2HSzN22zOPkT7LAH3ZLKYPgFZH7jwhV9Z70yrQTptEZlwzTUlfMshbrtrKnA_K8Gag08NHjF-r85gNHM8JuMQ4Q56MowQJg.jpg",
     "local_photo": "images/480.jpg",
     "raw_text": "📱\n \niPhone 14 Pro Max\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n78%\n🎨\n Rangi: \nDeep Purple\n📦\n Karobkasi: \nBor\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n600 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -242,7 +268,7 @@
     "condition": "68%",
     "price": "280 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/obk-noktAfLVXMKcZ_K3xtqxX0st3yauqApcIwolbmHoRbhZTfIgpARc6_IAwZu9P40DxfSLgbCQDCpHK89_DhZWEnrGWt6GZ7dziZlenEeiBudkxJFYVvnvo1Y5rKATLAzqhsrBlTC7UOr3ZZt_1gV1TC-U9BwbzeyOG9_qtMrBD242rlIUCh-Po2z81AL26--8R_jXucBBsDMHp-jcOiWTkOvbV213LnVIuXAAB5WosXs7gDsF7fCaCORmyd0HJ-75sjd9p6gYnuDA76sdCts81_Lwb91ia5uva6rsgoMUpbfrFJfjvT-SuOZAD7g-ZxEZVH81Zd22FQnHAIU5JA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/pKaFJ8a0k0K_toPkgaTU1Ne9vlVYeQ-7jgizEeL1bO-vD4Uk99gutJzszAtKsG6TWiCvDKPTHEGOYarW2Ke58ha675QN2StNq5oOz7Xx6YMA6HMxqxCA1Hna-KbHRtQ6RLasw9OUkeoLpegBHqXyfJsCkxyEB7KgfI389QBQAUoD1BnPy16mxwrw2HBibWDcfjBJm5tr9lL_zNL_8GqkEjGdpNIQSZrkwWH9w4CKPhB0CB-0_6nwPOCnwCIbL8ARlbCvxt3ATMU3ipDqY_XBGbLC8L2hibfgoiAvWvRd_9pMwjcTsV-LhBOM36U13GQ1kBmHyIjcPmkTWg-b2lDGiA.jpg",
     "local_photo": "images/479.jpg",
     "raw_text": "📱\n \niPhone 12 Pro\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n68%\n🎨\n Rangi: \nKo'k\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n280 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -255,7 +281,7 @@
     "condition": "79%",
     "price": "550 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/b-YszdDZeyksPFo736enQJ0BHCedz5TZrlyL9m3QO4G5WVBMtF9Afylry8fJZGpm3siCcszIjm70B0QKpRzNcH99qXANXcmBZ2uR406-0MAZBpSyZXXQXIfmwDAmjwrjrwbMoYxN0kpjdI4vqZGadZRXqzOiuOdwt883SD_lpE5HLlz51Yuy87EN4znpltuetRCAOacjw3jCA6efe-5Ocj6mNsAaqSSS-5LLF0Q-C3s0Et9q96xkmUCzzJU0gEzmQkkxme2z20gQHdPbpVRYCwXLyA_kQ1sc6svmn4k689psbYenVG6NNR44E4SL4Y6iW8WKla562qiUNDrH9jPYzA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/i7dblaVkYXxmSwr2S9d10yVnus9sMCh2V4lc7cOl0W7o0tyDfcjKMEtqP5ipxz5mvIqKwAK5h1QTq8uJ07k17n_6nPbaFpM4zn7mxNgzVio4L20gVORVrFhbjEsjeWbhTU7Uz8BgzNSS0o0pfJKTepMpRPWAnRbKVUFcoTzbihZ3gb12vHEwXlqnFLBynwyajKfO6V1wwMdQ7K5yyJ_KWbCEjJKdie4h8msQsSSrAit1wfVJDp1oQQA2gzWufGa_nJieQSHwQdkJp_m2G6prTXhPgR27a21PUiBzuQVslLOg1oGCU050fT_1MtE1zrfQJQ4OgnntGEnEcvEmK3pFww.jpg",
     "local_photo": "images/478.jpg",
     "raw_text": "📱\n \niPhone 13 Pro Max\n💾\n Xotirasi: \n128GB\n🔋\n Batareya holati: \n79%\n🎨\n Rangi: \nTo'q yashil\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n550 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -268,7 +294,7 @@
     "condition": "79%",
     "price": "580 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/QyBNLlUyrwi_JwlD6wIUBQWet_bi51c86pWBGZnm08KV6rHKCfYEoGJwazKmu0HEqac-IzK2lEdb-1e6xXvZb5LnpQPSJtNfENl-XhfNHALXqUrxz54TIhUPSZdp4FhNN-4ON1ycScAyraA-PO1KcfbqB8YJVi043EYmDYjB6pYyUqi2gAX87pvFEQ0YkxVIH8Scz1SVuHFb7BNu_QffVSgBw0_wJWJ9N4Um0DNk_l3Nnh5BS5-LPlt1zGMt7AqNQeEDR5oD_FLiCd5mcwiJoGtKjbuC0WZIYowLHU16MT49FTpm4PjWVEKR6uozc5YgKAAxTAs1LCJq6-EHIqF89A.jpg",
+    "photo": "https://cdn4.telesco.pe/file/TT9mmrVQXH9N5KwuGk5U0rhultpdwbpJ2Hmpy4C270SwvnZ3jgkd_iD-GV2utk0-ZQx9AWJFZKZKdSQ5ht7O1eQagEJyqVoO_oE6_PZe4gBJtUGZaDMjROwm6rZ2413NwepnMDzVp4UcYZHdYDZG4EchpJNZ_8M5sLJa48-xUjb5IVNtYvkZo0vtDYmFo_ANY8djwi6AlIUS_-twtu4EIVKN23ufS1HJyMtUi20E04bJQsRFvQhQAVfjASwJ1Isxh8XCFdb8xO08KjMZpQG0ipRissXEIwEt0kYe29c7jg9y8lSOJOhUMNnv1Lcl1WcdNvz1QHEYRIHZjR0xJ_kO0Q.jpg",
     "local_photo": "images/477.jpg",
     "raw_text": "📱\n \niPhone 14 Pro Max\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n79%\n🎨\n Rangi: \nTo'q binafsha\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n580 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -281,7 +307,7 @@
     "condition": "92%",
     "price": "1160$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/JSQmVKlp54x_N_GWiw7TjBKfKVzLV1yrt4kjTp96Wx3A9WVH8e7oDWEH_WK0BqWr5hCKzCPNN4mvXol0HjzlJ09yWUZIzi8C6iJ_6cIPaYU35kzflU7TlaCE3IOZWdqGFsWksGyeEh-z9vHeJJDeNLXrB5tJRS4QFp3V8PGk4PzT4SZhIapcKQIImf-OLHlwuP_UzKjHE2I8vplXLw5GaHNPH7OtGpAA9uJKSDiBoWYIB_GxikrISDT6cXUy-HDKNG_bRedT-OWrixpTwKmT_0Ttah6iGloo_SxUZBwCWTzKE-fgDug_R9faBzcfQJd2WhHifMTeroT41RSYkXIr9A.jpg",
+    "photo": "https://cdn4.telesco.pe/file/L27Pi4YwfrWkrjCxtQVHWlooDRH6iYlaV8cxm0JgQu1NduUUqq4I49theHXs0Nvy6bWbpYyJAMyA41H0qWuu8j__fxTyu6W-2SmTsMVNiANKVgCgt9nMVAHxVzEH0sSA4IaZlwXYHQqIDH7KTxiHRMOqrjjDc8Lyo6rWtRlluizYZY1xIlmxJZ3kX5yNBnO52cG3OirJ3Zt2vWI0ZaFkbgUgTbe_QcCu6JFdvusR_qWtEzRT4MwzM7Ly3wD0G7QEfxUBDcYbuK0T67TlrGxh9zFLY2s8b3SJ0IkYSLNyF3Dd2nW5xAWxnOtdiZwpC8yRDnn5_znaLi2BdheUvf-Qkg.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 17 Pro Max\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n92%\n🎨\n Rangi: \nSilver\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n1 160 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -294,7 +320,7 @@
     "condition": "100%",
     "price": "1200$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/EDYocieZ1le6dF2onQGPLPlYTY_K58urGZrGs-xOxFb0fl2J-2dNoiyebT3DhhPLOe5No-GVKl94C0N-50ENMy4VHZp6L2MTNuKBD77Sg_fZO5rpShNX19QtdAZZRqwnHyvBEm6s409CSbTWS-wRuIIzOrplwZFsXpAFVtGWV36ZTRYeFkjcU1YIhe3tcSyG1un7vCS4P_hsc4zXgcKkZgb2sXeXV_dlExO7Ok_NLnMTW8IbMkYDxtl5oLEIDbxjFd7JcesFG8-ezIos3L6MZNFWYJg9qehgMGkdBETdGYNVdU-fixdb84RLtZ0htoS_vdl3Em6Ji_Q2N1d5KziVeA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/NH0kx3AXrGshchvidAuj6UZZrz6lvymR4UEAwKzKgO__eVRpwe_4aO1XX_BN8v7vShHSu6-yZZYZmnQUyThLRGPx2wW-dB4722e3bCxTKm_MVQ_o9ICtEdsjfjQ8XwDgiOo5b5QjsFjf1W9Pu2biWyWjSYFD8VUyBlOnZNYD7Bwsu5o66Fjy4j5uiPa9pvEE9M7Y07FXMLa_sxU_7qjR47vKvbXi9yrT_FtaixJP4CvZrzcexzO9aDrv1nMIPxri0OX5xkJFuYb_Xdk_0yMxJ4v0LvTIUlEtAB0oFc5u0FdJdByKh1QdmcQa9ufZBx3J83efQT65iGqH5Ke2-TEpjQ.jpg",
     "local_photo": "images/475.jpg",
     "raw_text": "📱\n \niPhone 17 Pro Max\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n100%\n🎨\n Rangi: \nOrange\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n1 200 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -307,7 +333,7 @@
     "condition": "85%",
     "price": "400 $",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/TtyVIZ1VHhHX49N4iInXAjYKus35xgs-z9AikX7ed8BTzl4lOi9vWHZNT6e1zCGB_COPgeanuIDvWf1mFTqueyOTCvZkeKjpNpNVAYyNMdCey3xlcUEOkMmbK5K9T1tw7gJfrj9CBJUQdTM-bACRKM62J8vzZn8rjrNUx2tRJaukjXE5N8GBnPkIdGa0iVWuhQjC3AHg0QpJoRm5iFT4pjuVY90E-7710ldO6DoesW0iJJZrG0iCJysQyI0Jo9d-L5jE9xSrAC8i7KRpSf0thWR8lTDaBaciWHihx3suyuepROlcFy4Zqy-STf6pIK1A1CMw-qaYjgqmYRvcG5fvEg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/E5-792KDkM_gBMAbezo8SIJRo3suygb24Z8cG-bfsEmDpjqJMZr-0465rSGNC3AUMgKGMLXbrSPsC7e8ggJNxEtX7dW0L7gB_ZMnRRCCHWEL3KaAVlUeoAH7dkhW7-z5mhYBZ9NiRq8xQx-r5OtkRatTpMicMKYiB7d7FXqBCF2nhLIeuFh-R9dQ98qLbc-yO2uCEw7xordQEK6F59IM4aYMpTMR0iQfBtBi_Jg-28C7aW5iboFLmhi-9yGvuJjRP1HkhRk1lh3sDlxbm8wAHz6h-tsvblqgPcfnRmzxCvKLdNFl4aOl5v8HMUrB4sAMz3K3AJSo0Hp43YxkR20IuQ.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 13 Pro\n💾\n Xotirasi: \n128GB\n🔋\n Batareya holati: \n85%\n🎨\n Rangi: \nHavorang\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n400 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -320,7 +346,7 @@
     "condition": "70%",
     "price": "125 $",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/n-gjBx5mbCTIhe2WHkVUTD1I-VQhAYKeyn_3EKPtqQeqGJzRh__I9ujXZzQXBvS5bB-UepaB_DcKGB-_MGloP_0CmyrsqIRdJ3cgl9aoFc1wDoaxDd1vOzgoV5a_yC3CmCfN7JEJS6-N0ReLrF9Runx_tK-AhG8HbnMmKIDCNwp5zDUMpPBvQkU2FcRbnKVTgB63dKeaKIU1WRsAJsKGEDQ4TQkQTcHaFroaZVGuZ6BXNQ_jW2Lk1qb17cayEKNqfu7LdjLWHnqyQXUzIawtQYNbZPkWUOaDSL4mwr_cmBBTVzkWVWlvIe2WaQ5XL1Z5BAwJl3VEZcxzQghBXeHXgA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/vRvGX2OTHJ2kapJTcU4uixBOJOnrGMTQ2li21xvkpa8sSzI6hXpmoGnnl-fgi_LhOG_yLINw3u5RtakxzwMOmM9Ar8HXwsbWPWfhL0Hte9N7uoQeRDOBhT1mY6_ibJJuX_N0X-53dNEUgev1-KbjWwR6X1NfJ5rOvOz8MICxU1pAqoiA4M13Pr9Wrw0J-Us8_saX6h5yntEg_Ja7S5bZr52m-lkuNjZ_71cGsw7eMzFM6MDS1LEHtgNLEEw3J6Y2hDvWmRICynAGsTzNQi_QgODES7MLX-puuH74ukcdZdVLBRhI4t2Xxm4Rj3kOjI9LIFWWSOiTCmKokVNMSLXUag.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 11\n💾\n Xotirasi: \n64GB\n🔋\n Batareya holati: \n70%\n🎨\n Rangi: \nQora\n📦\n Karobkasi: \nBor\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n125 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -333,7 +359,7 @@
     "condition": "76%",
     "price": "500 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/WRzhztBnljHO7n0b50IpJxsXlGN3dmXyKdQx7CzX2FeCQRW6Aug32LykhT1fwQ4YyTJPBXdbiR_fugtQzg5iCSNyo71xdEyAcjUBmmNyf8Y-7tW7h2wCIVlJtYOh0QRWGK6Fif8avNYGuScG_WSFJe4MZqiJhskrvyaZ0J4YseIfWBcLPH3byJE3gevspDyoZpnq06xHHjSW4EiKwih84OUS4nj2YWqolBrlpMjRJK6kOjikEKL-pYlNj8CJUnKskP9AUP1jlYLGUt34f1cHCOmRvxvM6lGKRFxmVR5b6fwAeQ9wAXKW7C--T0wwmVD44TLJUcN9Adn2-fjzPaxa0Q.jpg",
+    "photo": "https://cdn4.telesco.pe/file/NzTlrx5SpgVU7MB8g6uYQvg_2ydjIiUay-7P0DJLC8m0u5bvOVdDBUN3loHCJrnQgbn3d7BhyRnjXC8bGAxSMcSRrkK-WWQYBaj2AcSP_8qheBpfTRFVXMjU25aGvjPHsma19Jm3kxWTkQFvhUJjHLZ0pUSqC2bQ9Hs0SweDNBLbXvGOyYaiN9qvzAogcTJ_PqGREnaKCpHVs18_Mn7B5SoyJe8zZG2ItMKcqX1uPZeCA1U9xxbbxEo9PFH4_a78RQJ16WY6L-QSjZ8yENAlseNwqBwzvVhgBNYakkVGgZrxrHkDKddkj4DoGgdbEdpbZkp28roCyciGojIwCnP_bg.jpg",
     "local_photo": "images/472.jpg",
     "raw_text": "📱\n \niPhone 13 Pro Max\n💾\n Xotirasi: \n128GB\n🔋\n Batareya holati: \n76%\n🎨\n Rangi: \nQora\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nB/u, yaxshi\n💰\n Sotuv narxi: \n500 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -346,7 +372,7 @@
     "condition": "B/u",
     "price": "480 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/nNSFIpoeUerEpbwUAhJ4JhQ_XtgeKAGZXQRdey8PXJKNJLgMKvD7YJPLYPK458WVrXJ7n9oslbm8HfQNs_BOwyMqAnWcZsuimVqz6fo6On2d-IiNKGHOgvAxCplBSmBlrygJ_sIPgDAD6ScogI-xaulGW8J-FCItbmWfZFfje88WL1WpAL8_hQga33GBrFKgedNCNWH_GdA7L7lAhHTXaFrJgW54jqV7ZfID_x98YA2A06_QURITHxPq6FbsqMnzrMt1QXZiSmGhNfUh4zndAJPpsKtOWHWRSpJcfpWJXlQDGhzEG0b_Xj_HFmngHhMnsHaCn8h4TirOECg9PTgn6A.jpg",
+    "photo": "https://cdn4.telesco.pe/file/PzePBrRHrce2T0vvGbo7_auLJsnVQMlvXOetB5FpdWrRtxEh_4NyE7ywdGBR0Pr2BHMrX2yaZPlXzImQZs8IhCR4eEEcSnNo54jM90bo309-EwRYhZ7APNeNfQCyF1FvykYBhrwhbhiqF6Cr6GTz3eJXd7aq2o1ma-z3ePiu3hTUkoKqyQz6q4Wuh0Y1l2N6ufshVExkYntCvpcNKO0tsMtR2hdpsYjU_-h3-8fWI7suO6I39EzvKYQQXbR2M1L0IpS3dsTMBaruPYCSkJ7vSwZ8Kf3wYmiI-hK1y7dmHD1-jMqO5oJ7gHz8MViNo1y4StAiTYC9gSwysdccuwiI8A.jpg",
     "local_photo": "images/470.jpg",
     "raw_text": "📱\n \nSamsung Galaxy Z Flip6\n💾\n Xotirasi: \n256GB\n🎨\n Rangi: \nKumush\n📦\n Karobkasi: \nBor\n✨\n Holati: \nB/u, yaxshi\n💰\n Sotuv narxi: \n480 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -359,7 +385,7 @@
     "condition": "75%",
     "price": "600 $",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/AY2rYyUgwItRMvUY_RkOcgarKkd2U8HR16H-5vuBKY8K9ib0NyvjPdhSMqc28aAmNfjv8hldZYirJyf0w7ll6bq5WkQH1p40sSUEkANLLU4UaT2mHPHH2D6Tc5wd0rUB0hsQO2SJ-557QqJ-S_99MoAxAOfIY9rONJdlEhAUawskclt_9BEA-5nq6x2caSzIjuOewhpoHXtKVeOUDZEpwJ2Qxyd95fuJBRbPpMwmzFAWFdlo3MUx7tP29NeVfuhW6SHgadkRyboPZ8IEcK3dmc9khIBYHETy-liCrxL2MNcwGEND5BdhwxyZD7zkLiQERtdkXac4WQ_5VCYTd1-Meg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/NmSUBGqzXAfkymvEfNpeCjkbLXqNLSml_rBoJzQpV67TGl--MOSJo5QHUNa0mGxL7Scy6Er0aSPH_DZQFaeQdhsm8Gt_MYxulELilntWWOfuaQt_yfUV3YJN9KWOh5MPGylNKfaurjVDPKM_WaqCJiSrHgKZj3Z4khsV7sD0BxewJvXIYVmGQFLhLpSfWByfkTHi_FOFS9N3BFEmu6DE5Eon3BKQ4ArqVeqArCHhOwzpQm7xhPrE7vExnVGnm7YksGFp2xKNtm3d9Xt6FoHcKEcIhrqluVejNeVw_uIMxjCRt4vgjeRPz-pElCXIPXh65mXi-tjeg8yzEWsOkD12tA.jpg",
     "local_photo": "images/469.jpg",
     "raw_text": "📱\n \niPhone 14 Pro Max\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n75%\n🎨\n Rangi: \nTo'q binafsha\n📦\n Karobkasi: \nBor\n✨\n Holati: \nB/u, ideal\n💰\n Sotuv narxi: \n600 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -385,7 +411,7 @@
     "condition": "78%",
     "price": "730$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/Tc6nWDzgCoA9faZIE5RynYqLpAJFgpTZPX9qC14OX602y6LxyTnsENlPnQEZXBzuV6q0EFN30NbbZVBhWRKojSJfu6RSS7u3gHvBdT5OyW_y8YGUWkzf_Sdk2aekIC7gMa1mDRig30E_VVH5gDO1hvHn8VH1De-bnBB36JQlu7jXDSTLImqJqN9Rm6EwTzPwOiOnC8R15gf0vOdnG-u285j2E8XShW9zv_eXfZbcEvXfh92yNx9EqI7kIl96gjOl5sYsHXPAmq4qY_52EmfqchxIyWtAN-nwqeiyEb4DyOyb10P5BFtce6pUOt5U2c4FX-DtAkKZymVfKPnJUAiGdg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/rJ2MrOyVobglduxPYN8hsWfBZjV-ecUAwzZNsOhaMFnCTUIlq_OiqHvcN-RwtQfxIsHKyyla3DoWREHvuGS6tZrRIjyL_RaisOF05sLCl30zvrFd4yfsx03qR6BJ2spDp4IvGSLyAxGW4PuvievoQ-bPSKmZNuvQA0bZjvCjHgwGs5pJrRTEjIrDkMFloFRQ2i09z9-vTXcyIpb9KBiSXkbOJvHYbtHilD-B-NMFWdfV1zh2h8z-bfGyJfXxr9X9I0SqeJneQKHnFYCWmGojjdXia0j8uFRHvVTrkYqmCqDc5_oBOpyrVlWYpplSAM6GTixiHr4DxDTdcLB5mAW5bw.jpg",
     "local_photo": "images/465.jpg",
     "raw_text": "📱\n \niPhone 15 Pro Max\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n78%\n🎨\n Rangi: \ntitan\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n730.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -398,7 +424,7 @@
     "condition": "90%",
     "price": "520$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/tVdhq6ojZjDMMdIcyopBTQ16AXBk5zkSPnKyz4heGIIKd_12V9Fi9qBV0Azax0QT27mMQl3-H1k3JRNs0o3Yu_zkNPJ6ktt6Zqlsq7LfkqwOWS6HH2a_qAhNQUBNrA-808gRO4EcUejTxthhvKwSb1O1wr0tyN_q7I7Igz1wCNDMUsoK5Ky6SQv--CAff4fPeBYj_RErkCFWXpuYM5uZ-j1ds_ZyMLIs7DdS_lhMkWNDpf409ci9mwUKPz3LA_SMmvMfgz0syYKcR6vsXvYUV0pvDZQ0oK_ig8UZZzJB8ZMVc0jtRTSuoKtRzlUVMK293CbmEVVCyloHrgcMh12K9Q.jpg",
+    "photo": "https://cdn4.telesco.pe/file/gTGD-PNYpu2HEeMaepRcTNQT1s_WLmWgI0Ey5nYlKxgh8_ALGo5Xnw8zhH5Q3X4_1UP12gK1DqAXgBWR5xNG2UMwIsVrp66bd-kxEkHeqWo7njP5LXJrbc-A_iqlceHWq_Bboke3muDu8erppYKESUP4_PkaWbLueX-FIWhKDA9HUfFFum4ndxTtWHJIGxrykumjXP5HxdeI4KbHbx_ehPsXr2ibOwg8nxW8Tjxcva2rU5dyumrqmwMh9ERspiImqNLbO9JFgvPNp3YbX6HCz6rJkDatnynB2AeUqlf1bSdu6FQFcK_Uyizkayem00ZAKnkVUv4bVNsv0xCJF3KSEQ.jpg",
     "local_photo": "images/464.jpg",
     "raw_text": "📱\n \niPhone 14 Pro\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n90%\n🎨\n Rangi: \nPepl\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n520.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -411,7 +437,7 @@
     "condition": "100%",
     "price": "370$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/TT0SZhnPSxgzHWIC0rjzHkwXXIlt704htHrlMUpFhzHJIjJjd78PDol4lEmIqqBI-T-x-eIsSF1iluOkHxtIoUsbgWhEsZr5eh6WcS33l00YeLvOaHSmQIeUg8RYVbryspaZNDoN-WPjHOWCuLarGfCn8iHEvQqotqUCIwXxy43kicNBix-5onF2bUQ9Wf6p3k4qVThNS63bkOGkHj4cYI4oyWkEUbzSYbMEbZ-7Udx5LHVnBnKaWTr3H7Ds2QSIiCSF_BtqdStV21MYkDAB0p1rZ5eV33TEaegShrhBGJeg9Nr_7JKkKgPff6zxrpbfo0-D8eEecrOtgVCWzS0ifg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/a5I55gV1d4OklebHFxuBc3QcOItxMgYt2PmSta-bxlyNVXohDKFlGSHP8xwXhf4yww2PYviWnuLT1YFrDuDqA0QxjtK-C0otvVoMhmV-JhyQ4Fnfu7_s3quy5OxZoQfnKWopHUT61I4ILAkSIYK0xu5p0rYu14FKcVI0Lkp4U5oYHug45rdeIAsjaY-xzte6BCE0p0s3KPK_mesze0VD36oh4nGbUruNg5bDLnahn6w5AESO_qaKe6K0SXDIcXehmtSkNRRgNqxAMz_rMGAS_AEzBrpOGWpcajULSBOC8IS5IsQY4RA19zJdtDOP7c6Nb8Tr8xsCkUjc0txL1rkxoA.jpg",
     "local_photo": "images/463.jpg",
     "raw_text": "📱\n \nS23 ultra\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n100%\n🎨\n Rangi: \nOq\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n370.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -424,7 +450,7 @@
     "condition": "99%",
     "price": "1180$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/J67MVf35RNDT8paUitC0XxkyTqgS-FpbTrmQJKISCpXCRipy-rFyFG1NHfr6pBGo65XYauRhKdHlr7CVgRR3w29_Rul2QWx6Srstut3nIj3mtKRkYGeg6wDxI0blDaRPWcU-ZAeygKYhx_xeX24-g2tRNT2_b8mHcB9XKtB3-5YY6g4qLWvr5A41zCcAKBkDcnPTply1_st9sPazw0PqqUiiThDK09eICyV5wXdIfqQ4BhRmAm_fvPywED-JHXK1lCRCYtjYJ92OkKyXcLUIIaG9gi-_Us2wk6DHtCTK3108cKHfzFHH2DSoWoqMSUimy9jf_jLEVeXNCoCq2vtqnQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/oPymKN9oar4TqgEQ9mbvf_M0FnrdRO-Ze-LgIQnGUKs-yAUdKQ-FQyWcrnZDnlNk4xEMXHFuR6L-3fSDxPy5zqT_bzQ__3NPqxKa2pkSQAKVVnHU47PFcbjN6th0QoQkAlEKb3D07fB3g0K4CofpKNBFZntx0zDTccnL1NdohV_NZTcwUqM3E9yraTAhhKRt2s4xlBKg9FmR35hpA86tX6phFfVSYOxR-2HkVa9aTIf6ZmnxEp2X6ekZKr3cSb83xCCcmq0ORjlQXZe9gOYDcuuxt2vl8w83Tye2ocbbFKgd-IhSYUrCbcmkM4p_5q7plWVFaoVmKFwxFBxzubzeKA.jpg",
     "local_photo": "images/462.jpg",
     "raw_text": "📱\n \niPhone 17 Pro Max\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n99%\n🎨\n Rangi: \norenge\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n1180.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -437,7 +463,7 @@
     "condition": "100%",
     "price": "520$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/bwlTaWM7V259pNLg27bMC6C_oVwkS3bF3dh-P0xMbAWXbaPZurL8NhIvXpnuCHyQDxmZ98v4p9VZL7WhIiJJTOJQSwhjkYzkCTlNlzkIwTtxLo7Bs05uZh9wAMgGH-yI_HUmawQkBAsrXkIiZsQbXKVY6LNRubzMq3uu-o28o1aILY1d_vd1yjlgdFXPi_QGPJxHfrSQIdkZGcFCgZnGx-khz-3gmebGTCxd-yAbLh_23TfjDPHUKPleHNTF33fjkiRzIDRl1WKryhRB5UBiujJousUE_ALztJ7FJhZQnghjaNUUhLg-KtywciiGf-Ka3V5xoPs5IDf9dqSH1M6l8w.jpg",
+    "photo": "https://cdn4.telesco.pe/file/EvpWo0xcbbFXkaXQ_5h_EJulE5UgwVw3dWXgNlaJQnWRnqJ7Dgs8-VvWbrPiI3TzzNLAN_cMfxhT-tENfrFKt1A6bF3DFSqMk92caq6RTlAiytKXY9dm3w1rqSBtoNAXnU27sXK_nj_COGQv6eefD13yL8QeV1lvURAf1Aszi2Qxl_9f9qfDA5b1v4fZj0GeVjIkggf_0H5rPFqoGE5kHGqxEvT05fRHcIZrnbxiCzEaqu2Ft0DGmSOwU74lpxJiD1A3JTRDCSgQlt0lzYtMkozwsn5TKYinlcXcMu1h3-FMoCISIjEJM71wl4NlbgkUvE284qZfhl0tTtMMq8kLoQ.jpg",
     "local_photo": "images/461.jpg",
     "raw_text": "📱\n \niPhone 14 Pro\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n100%\n🎨\n Rangi: \nQora\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n520.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -450,7 +476,7 @@
     "condition": "100%",
     "price": "280$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/J_75YfuWlRGmKtCtlQzFOZKp1pKIrzHYG1ztHUPVFfQ-s9gcmB5RKlemdbgBDayxATisdWhZ8_WtOGvOHBWnb9r0yMe3n1Zal8wEskSXjTeSAq_7vA5QvqUiy17gAOWqfAhvV8YcF-qkQsJCyexq_m0p63kHW1VUJq0CP-CseFxj2b7PYMkACOkTTFa-yKxUfpRk7RGnVxsKMtSVxdAnFLSld1igcBFhwplPRzOPPAFsEc84tYJHScckC1WLKcnXm7b_XvOd07qBovjp5vAiAGN7nODrpJ7h1BGanfNULb-d1MkIu_BZ_t3OT9lfh3shpXA9u7fn-WU3xWKiJOkTcw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/Y4K7ESJoIrlPI19a5qjgl6I8O2UkgwkCZhvitja4wBVoXuS_iKho3TFQVNd-07K6Hlkr0cCK4bZc3-z2QpjBBRSCTh2u9Vb_bYjFChZgdPyVqiTJbiiP8ajQ5hUzn2hyOYJcKtb203kAGFVnQzkf5-WbTlcSx2NKOdhg7imVQ499ztbE5WDnufdi9qd33xKajEdlEzHQKV_egGyDFCTT7tiMa1rq6uL3qwnu77aTBAPD9hzTOvR45HAULChuUmw63gAnz_73u0271gfxACGmCiotPZIWNwuUqO0FWqDkgNXkl7ncVOSGSikEwHPySPLVeCJhXfkM5yN3lpRhfvVFOA.jpg",
     "local_photo": "images/460.jpg",
     "raw_text": "📱\n \niPhone 12 Pro\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n100%\n🎨\n Rangi: \nQora\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n280.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -515,7 +541,7 @@
     "condition": "91%",
     "price": "250$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/Z_9V-SxkzUpeSxrkTvCb4EP8JWdfVOh1DI_I-F0aWQhp9TK-o5pfU9UiiebfEDspKCB1H78as3R2XHqQ1pI31vuNwVIXfO6l_m3KRfUmUvjyiiDZbjeHaIfs9zkHxXaFlKUj2d2wG9L8h6dFK5Q4C2MW2b2kzzTXlepNchk0d0xExupSpUm5BEpm1XZBkHtix6uTiGVVLzJQu9KdCodK2ln2-GdC_XYudnPb2pm4paTApfGAVcCy2ynCcS_Zj7EGjmAq-ObP4rOfB_kLpFtWeKfsrjyrTbqEOH7Kyf3p_kOY8da9up3axmw3hZ2xM-RQIsR5i2Z03X1Uw8RHZo2HqQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/VvMv48Qqd8gq2Gt_y955EdJZLDEJjjd1-JUCxl1EDtKqmXieQOHp9ewYLBqmzKUzms3E5TiYhTXO4z1gEJQ8s6rUmJEpy8B1eXc_mp1lk_JtW7bxeyxn9P_AWx7QwwKE1QOxGZ0oMEt92r3uqziMMBzmO68y6C5MYYOk9GRhR4uEQFSdF60lLjUNlt3GJNLQ_LvjBBc42b5t7JIYMZyQTChDUvvPaYjNp5AHRXv_Kd2lLZW-w4Q_EbTwSYLNrVTJBooi8IWETDTQLTBe6wIb6IbpOC4J4SWtc1l-ghyZ3-BFQdKJBJrfT7dqLcd1gNI537ErB5BSglc3YOiLUMQc-g.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 12 Pro\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n91%\n🎨\n Rangi: \nKok\n📦\n Karobkasi: \nBor\n💰\n Sotuv narxi: \n250.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -528,7 +554,7 @@
     "condition": "83%",
     "price": "480$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/eBVNLLkBKA-KPkrORMHtLtN0QGsByrQ9DkCHSmrx61KNv0YoRWFES8qsYFc9iiMc8iFuNXv8ujAy5XjAYPTBO3hs_QlVyePXZzV-xNRYsD-j3VimoZrOByne1pbdLHtyB84J47TEmHBpk-oZiqmGCboO7Hu2_ixtrbjcKavCR4h5qKKgeyC7CgT2lu2OQ6n8f2ClFcPIzAIL78EVkrX52xAdWMAVrWaBz_LQ7NjRNEcv0CUAVc4t9TQ8r__T6XNl009F23Rqqj4r2BBQy3be7ctpbag7o9ItcF9WGhduB6LwQkyzy7XhGf-WQ1e3WG0tgfU29JA1RiTRWbaPkbHWzw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/vsvxzxguTSRM4jT_SqFT5RtwtnAQJbE7mFPPk_S-_YkK3iTH1arnyaYBg2zWi_wXxnXtu1inAVM3G2tsOwBIMdsjxitovlAFd26izMUXWLqiT4ON2a0tIJp7LuBC4izwvgjDJWPOgCSc-f9ADBIIl6uesUirdwaBjNtTVm392RrUs1rw8BQiICp_47HPtEI9QcyP3Xhx7kDZmJHhexuK3z0o-WilJMgGJ2SAqtQZhn2jAZUtJTrXoF30CNdwQCvkVaxtaGaDqgL9e383VAhaKeoNAyrZNFgXbXqfdrzssHPMZzqM5y-JOz3wlcBvTFHkjE9NNKuhpGAKOEjZZgVSfw.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 14 Pro\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n83%\n🎨\n Rangi: \nPorple\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n480.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -541,7 +567,7 @@
     "condition": "78%",
     "price": "280$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/LWvT6eQ5fURG3ya_o-1T_toKZqaom_PBKKzti3v8TNElS6fPF8O3t5dVL5U2BkI17mwx4iq7HNzVVcstd1i4DIWUcaS9hNVcmKgeMyLtjGgLIKjHS4hR7saMt1xibza6r8mUXOntWe4Wqk1_kvaDAZPc2Pd9BqGN4lgcvgjpeWwB2U0gPVIhyPnoMWBjvngatypuiYNXVeOya_BMPXkqDIpajJoqp7PTjYw0_SSjwaaup38BQJB06AheEZjT4duXn_ftmKp4AjV1j0h1_SGFVkuYuukJlnSrXdJnz9yzmS7UNt2GV6eT8U-3eQlBG3wM5SGVd4XsyXjQsoTjHxRKaQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/lga-BIPa5xYXod9JPOfNR7TX3DC6dwogDz1e49Sjurt_E3Ev9-hf5nGsgT9veXcp6x8B2Wt8DPCOsLfsZhuPW7S_MgwXf10AckrVpo8nXl36OZAGA41qd9NEdmYph2ESG7ZCLf9RX4zBbG0N42D2iE6Ac2e-mVrJa5h-jkosLj4Dt3WN9nnduZ8lCBaQJAPxC5fnuQb3funn3hTL0wjtbDMtS4dcoYBegR99hNeQ0AX13TeCpNxlhu97bfpLefosQ4C1uF9FuF-U0QDyP_ATLRwwmS-I662bHPE7vwZMeYS78WbK-m1TZ4YRSkFrjzDuU9sG7M4GhKop2N_sJdNuRQ.jpg",
     "local_photo": "images/452.jpg",
     "raw_text": "📱\n \niPhone 12 Pro Max\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n78%\n🎨\n Rangi: \nDesert\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n280.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -554,7 +580,7 @@
     "condition": "84%",
     "price": "600 $",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/CPIw1aBUL9R_2jxIy8ZJcfsep4Pl8MOwSu-VLoX0jTUdtI9d9ReaEW4JkbZDY4nNLmFxE8lVPq0tGHANxp04v6-wpGSAurVLabDxxzPf4AzF2W-eg88OchOkAeJEYmPV6isRlXNMlEyrshR47qDNPt-mv_qd6J3HDWoxBJSqkP0l0eZ4OSgku01KwVjwlPblAeN_BwvHqGFqhW3GWKkLWSJjuErCgRlT7H-gCbNIxoGdn4uATZSZE0JpFuL20uL-qnIEDjDaa_BW1prke4KENKxXPoM5Tbj7KK2vrpy9wuCHk7O9coEw-kS_Xg-abOu1Stw975UxQmj7nYUvcf4EQQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/Gg8Y1eWTP9TsULttvdMMElyzVsEAxl3Vzspj1SJd4iaB9gZDdGqO6tUIxc5qrBPuC-hLOshhK1v1QRXV1bw8ixNq5yYNjCpsPH6iazLxzEUlwdDi_qIlqcIBqYBsGzsDK-Jvm0iOQefz8TLIULYwg9J8C-pNtQzHlUHfd811WzDIYJDRYOxwujScvURRYVY4Y2lA8w0w-RQVZvT0erzmHZjB2zJEvExpn9mVOu7kp8Eg0ouMiEwYzRt7o5nnGPTsxe2ht2tFA88uBgr4RX52-MOGqafoJ0_VJjBs4oZEwVpWn-Vioa5uk5LA5xBjtxmVUCi1GHWldokPfpEVG-KOMw.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 14 Pro Max\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n84%\n🎨\n Rangi: \nTo'q binafsha\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n600 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -567,7 +593,7 @@
     "condition": "100%",
     "price": "1250$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/B0VQ9SycN2yNrXvAQ4TeZpz2auCSOaUFtOz9rC2VpM-2RD65ivgkfBQzuZyBIoa5ujHJMmyRRunVnHMe-cqtxv-BsxwW-oB8WyAu8q3CTxCwGd6WpsmrJu8JOnlE0iDPyJUE_kp8Le2TMEO4czl1osXRkNQKbJ7qTuO_IysEWrV7HWQdgKOFo-PjAD33jYddVgY5FAPDQsmUc0jqSqkbtPCdk40CUqbgwiPc7s_pj_D0eApBr-2hY1egvOLNne4wd4syZk11jKoQzeNmlQ_vbOw7eeQgo_7qEPjrwGuNXP2mMJaEaroWjjwsOLZKfSzOTvp_1XmNP7yVflRL9vntew.jpg",
+    "photo": "https://cdn4.telesco.pe/file/A-iDNBJ4_dNrY3eIgqIfGZWdICk-_pTDA3UstGhdk9JmuVXf23B0pqPAewsht4QOa6UNU8N_u3V5xxqeVy0YnherWJ9mUZHhVo0lbmF3WXJyT5drPopqwi-Cj4mpPxAFgYIoBeLtKDYWsfTzaAgYRWJrrtM5063k_S8S6zRcRSSVdHuPgmH1fM4dmPGJXQ-N5yuvsfoP1gVq_S1HyXLHKOfU3lSTOsBoGKVbeic3k6lso1YR6npNsjycq2Dv66FM32ZLGGy0ajbE5R_srjLlt2KJ1uqaZ_t3wD3PnwkT28Xk9rY3KonZl79rpw9Jin2gU14kdhJmtcwB0JMcetOMQQ.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 17 Pro\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n100%\n🎨\n Rangi: \nSilver\n📦\n Karobkasi: \nBor\n✨\n Holati: \nB/u, ideal\n💰\n Sotuv narxi: \n1 250 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -580,7 +606,7 @@
     "condition": "92%",
     "price": "920$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/qMRnD8ofoektZj3KYySVNftMOSUCqX9nxthJWumIRDWWeZsyaJ_5_j1pwn6-790TAvpqlmH6CIuF4Y-5pZsyMJSNzfg3WLaPs3-jtxlQU9DquXADFgYsBXuA5fRCA9NFddnlgA6mX8gnVxgGAv5lK95vqgikrMA8k6jTuBd6ZSLSj7IGBNjpzSBgE0o7wcae8b9rOn_XWefoS2ugspU29ryuskQRMQ2JUiS8EiVffsVP5HJ86wTSUzaz6FT2EqHzWdl7eCO_fhnaWJgQJzXiVrA_htV80jVWl-PhXP2dOZph5fQChnkAB4oylRDH4K_0eunXeBtc-L0I1qSwPnR5gQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/Ifz7nXnJhEp6Aidye2HN2f1MUh6-HMIIPYEyzVbpcaKKhJvjomWf9-Dx1d8fKyQd6arQadtwU7ujmbA8ewJQ_aZ9paR0fNFJqA7r5mdRw-qAdTOOUvu62Exyi4hUXE0TEUf-RuR4BUIlGJYlWAATns7ss6PxCF-ocoT-GGVK7x4HqYcqmZDP1YsHCypu6_zhjkns1aaWLiN-vXo65kPEPipYBWJg3PMXWR9w9oc7gKSQMmVRWKNy5D8hGCwYjU2ih7r-zC8PQFEYXbvVTTp3ayGJBj7i7xkORD-eu0dTHuuxdIJM5CTcuWTT5Q4xfHTtU24sXLNAaV_jFgtubqVxzw.jpg",
     "local_photo": "images/448.jpg",
     "raw_text": "📱\n \niPhone 16 Pro Max\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n92%\n🎨\n Rangi: \ndezert\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n920.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -593,7 +619,7 @@
     "condition": "83%",
     "price": "600$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/QoEa13WKyl2zNqLl7zxpMfEQyvgIpru8vfO3RmNpZejdKTEOqg07tP3nLXuqJqn0Ct5m3zDYcGaBc03NPMuvsUJc-2CDEbbLz1Afk-N6x5Ds4F3Lzq2cNx1OpTzYbVPiQNarKR682sKrYoAYgn-BXfgfSCCcCn-BNr35MVwCUcpf7oTyLwkcEFf9PjIBNdlXcWvgXjUpT9-5FrobbpPUCvnoPX2bp9qwVkqMLnznD47nFQqk3fwJDC5DLb1BIPVKOKzcLY9lLUEwvKif-1cMIE9VVjzr2Y6o12YGxPy8-my4mIda97Z17mHOGtYXIYz6ycHO7YyOSasYuvh2crynjA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/OBJKL_BFCFVpbSzx0cvZKe2Ckdpyo_AMt09fWBfDmFUr-i-nW2rA3jDSY6aXkbXWiPYcK2OfyKRHH9akSyRyM67fw8xFkEglxTWkpwlAbwuiJfIAUxpuP4rQZokdJmfujnHwg478P_QS4xdwv7hL42fFQFCbYFG41a-DwKQlgFDPH8ld71OPxyDhNpxftHzBo1vO9XXJo5bwP4cFKv9HFCapPxqF68FVWcOY-L56N8ZHI6M8Cgkl_bd5M4x0KjsgeT-k7Iaq8aUDgUuXX8g-9xdWL0keyJxA2vjUEYecJugNzA5EBNYDPtf4OMIjvVRVKdqdxwtc3f4N-_y2SyK-GQ.jpg",
     "local_photo": "images/447.jpg",
     "raw_text": "📱\n \niPhone 15 Pro\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n83%\n🎨\n Rangi: \nQora\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n600.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -606,7 +632,7 @@
     "condition": "85%",
     "price": "500$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/kEdxvxuSp_R6tutngLs50ywZsBGSeqpJnJLcT_uVOpHo6OcgxNJDZ8_Vv9oWQvUyb9VDV81hikxR0xs75pb_NLEvhdvE_Sy09oTqBggjbWVn2MlwiLNFp_mGNHot-NPR489d0XK48DMyRQSEHOyTngr9qplBXLJKInRGcNyg4S7GD8FhOhSqr5hKaJAAHhr-3DX93i4FtpUpymKeWysyTv2LyYCy13ny6y7V7BDBatHHyCHsc426dl1L0QlNtXWJdGu9TUcHXD-shLvh44sWoK_ekKRqd0xNSxOT3qb2I5fVmFqKNqdNzv8iklzIdT0ETJonFFVpgs-cRqvB9icdAg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/BKqnpuBYlnRFzK1pIrZUEK7j66TObJ5gO3mT2IFOK_uuRH6GXsPNny0kDiBgg8qhNedi_Bbrg8eY_H88ZM7RhEDjFASWt73hBtcZNNcL47HmPkEOpjIc2dXGhBEPYkKZIk_RRgL7jf8UXRmlpnIZI364u0ZcdUVlR2Mf-yODjAq47wFc1H2QSubK8Z0bCvdrk9z_Qf77ikswQiSWpDTqm-Si4RDcRONijQ1vlKl0fA6iSphGa6TEjoqpPeZCDETujxY_RLRUVKPJERRXoF4Su8mle7NZXs_2DTpCl05zRaLzRU4zWywxRy9BRLP4sv0SYf5ZhSZM_YsrugbnYdTdhg.jpg",
     "local_photo": "images/446.jpg",
     "raw_text": "📱\n \niPhone 13 Pro Max\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n85%\n🎨\n Rangi: \nKo’k\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n500.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -619,7 +645,7 @@
     "condition": "80%",
     "price": "375 $",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/LAifL84yUYrzMQ4jHNMmcDzLnyl_end2Rl1tzKT_wvam6jqt3SB-BaCtPOrd039umM8m-uYlm1B0dDVtD1GbxlL2DoOPINyZ32lbFD82ZvpWLVyfkHL5rX9FytD7pigyl3es9V4qJhj21c4-Om2AOxdtxmOyw-kgZql1pdHSPP193GhAiCj9OGvr5Zd19AaFkFAHpwX9fzFb98bPMHr_d5QHRpHnR2EbqaMDdbbMLJBbgrlYi160CJqptw06YZ20KhnR6uvmb35mBbY-z1CMmJVxAqxnx_VQKJGjDvToJeBf-y1Ys6wACWRRL1hjzOGh1fLEBQ4oL4F-g-GBPIQrDw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/hIeu0hs6ySft6VjlghW332Nl0MudSQzTJHa_vYar20_FLq6Vzu3WqAosXkGivGLKHQm3jqzglk5-1NoTprmepo4YQQpAUoKyrVfQH5e16RdulG-lQv7Mo8X20ihjKhaEtkw5rzcG2ij7NrrffXJ38DbKBgyul-qoZH1F-NlIWho3SAxRVB2FyKwjrlrFlBvN9KZO2hITr-Hmqm1gWu22ng5q8GgDSdPs6R1kNDfurWu0HYGPFhiK1QLugdFfhm6Ms7lPxwjM8gwZ6_KROjcnFfDkpEzsHSMrGwc13mZLOF4Lpb9dWMVBhtn9C8kOIXN51blRL_LSy-lk8UYInJ9yeQ.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 13 Pro\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n80%\n🎨\n Rangi: \nHavorang\n📦\n Karobkasi: \nBor\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n375 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -632,7 +658,7 @@
     "condition": "100%",
     "price": "250$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/i_h_sCMlparDk2iAVOZEi60DVL5CDgWnqhVAM5ONK1-ccEmx4VMBTQcJ5UzRmb4wLm4lFkt-7nZoA8V3P2Ka4mV_5DU-G8nlgQXhjXDgkEG0n-2K0QwHkVJQqpxesE_A9sHxAeFqpuiFvQZgIAaqrbtGwATqLg7UpV0cHPWbvrs_RP49Jjb8Hs29R__TQvxw3_kJKUzRFCPQ4BNT4sGOo5ybMQBtgwaQYYvWR2NKZw5KcwJWaa7AwsM6VA-orNZR9GGO20MYEq76NyxvAGdkapMtq_rZ5KG_HdRpSF9A2Vlm4aFeylDnEzHTmrgFT25mMWfcV_b4W6_Z87-Bu7N62w.jpg",
+    "photo": "https://cdn4.telesco.pe/file/H4aYlZ_ld49bT14Fz0alydY9znHZuQj0MpsyncUUKnLdkpp5VQFr6QEF9cS9GlP4KM-jsaCMxHGdjlremQTgp7x0bbcSad1LvEcf9ZKUaDwpslyPrg3cn8aj5Kyoi7H3GfSeO1pZSQUIIGWx6AVQzaTYDTWlvMblLrt40zW7yN0RKsIJfCjF8LjghFaQbOXL1NYFraQH65fbXlcsdil8pNY-Z3OwyXaa4m7HVMSlwwL0W6hAEAKqBwRfDZOe-J35JTQdr8Oq-NpDJJ9-qntydQESAOHgCufE99cEtufG4sBR-sybhH4KscleeL3ShfRXfsTDLWgfqjOFw4bYOr74XQ.jpg",
     "local_photo": "images/444.jpg",
     "raw_text": "📱\n \niPhone 12 Pro\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n100%\n🎨\n Rangi: \nkok\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n250.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -645,7 +671,7 @@
     "condition": "83%",
     "price": "243$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/cUdnfJsSVvWJ0DGphq85wWM1GmHhIURoqr9sWAUwds1R5smafBZgIKHTTHQx-aZz7i9y7puAUaPVpQqLLixb67bnAp9MDhwThsB1MEj4F7oX-3RXf0JTkl78xqyc3-ujVARuHB0Bg00bWVnHBysskcp7T6elze3k9a0DE3y5D7Py3ECuKo1SDB6Zia4lci5ULNJS6XB64YJGuuW9-M7rdfkUYHIxg4KuTGUIPVxLP8pUh2uKZsptPpbO5sI0OrioLaI4zRHNcXjbTuEnhkLftUVvG69QqNkpxdoTYpOj4xohXiTUwHcifkypBXnmbr_pMXSX0WPB3u8jq702Noq6Rw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/R3R5mzQmS3SCC-doNmgtTbLM0ZDI_73p-DyTVhxMDzVITMWVnKp2id7DP4iTRrJMPzbwb2ni9A0iWqBHQrYy2lCOvdvhRWnfpWsfvO8IrF2x70gFt1VlpfGRycH2udix7ZRY5vidvYoiVL5RoDJpglIfGEHan9F8wCueD026J-p7lGfdDBhH3QqvA1BSIYEKjSTbDLZdW0gfwvEvwZqFYSYHcQskUEUEHSZb8SZI3EsdJu-YvkeQFTp8rMJNmVpdoq0qtmspc62gCoYpS1e0q72mzIAeL6ljZyDqqSY_i6IOu6EM6VY9vgcv4zlgRtB8IBaO6KPHaMiQMKgVdmdYvw.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 13\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n83%\n🎨\n Rangi: \nqora\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n243.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -658,7 +684,7 @@
     "condition": "79%",
     "price": "740$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/UC5WEG15qmXMc-P9YIyDPLB8jd-hrXjzF4ZexQTGB414Fpqt_urcq9XYY6smCRYbPluR4Iw7vkFnjrhwalfcEcgJoxvR1Q_nnFez1uKzF68yBw5U15kPgXhqIRMcliJgVBUqTgTK1tV9lrEjr9EDa-n748WE0NvduOiquaIGh7zojybnIMdDxFRVFyNZfCS1VNMCCR6weAqdzmwT_exdDtykNd-KDW1eY2N4EzXahwb3uXe6HKBDgmK6x0kwD0vLXKxLEjf9fNHdBkDgDKUr5uZiFwcls0szQQwzMhDBTwuqH7iTuuahUmAd2VUVnvK0ctikuSFzP4UcJhKmcgbt-w.jpg",
+    "photo": "https://cdn4.telesco.pe/file/R3ezHBwdopuG3r1-MVhv69Y5Kuv-C6fdjZllDo2ls_3ENtHOEAKOGsPOys0t7z4bu_Zme86CxIDu351k2xkEYMil4Lxrswodn5oloKud7aqmrgquXBEiqrqLPq0OAI4pCwQDs1y4qr4ZAavj5x-n19nFUNeY-Lq73FIjOADSrGR4rrQzboSjrTBYjWpQUb-qseVheM5wXeMCbt9KA3o5wYhe7WSE0NjCPZaergxP6tcfqg62q17llSaSSKnFoJItHyK61zFH891RsRGRK6wW1zS6_G7zjpOWLcgAGU_MMKUpaGaM3afXu6zitEg46GMDu4euLo9zg8o-ljhJ-tXaxA.jpg",
     "local_photo": "images/440.jpg",
     "raw_text": "📱\n \niPhone 15 Pro Max\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n79%\n🎨\n Rangi: \ntitan\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n740.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -684,7 +710,7 @@
     "condition": "100%",
     "price": "300$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/duDMq0KLSDHRDltrANtTzyShG5mQuYRKWVxQe1G-rQUW8624RgxsicCfp8OIn-f1FRaRdVMJ3Vabs20Bf9gWc511DlWT4_TMkNaIjuk927zPVCJTp0q_cjaAd_W86BBL_laI6JuMhilTk5RMkDNsRS7-lrp_NOwmMhuxo-yrDHuQIEvbkCXuDnitb9O26NQDMx4rCZcLGLDXuEgHQp2tbC4zvvB7blNoN-4K7QZjbCEqaVKlR_eayC0IF61KHn9oqtRlsVypY-ffW3hAh61AX-T4ehbOV3YI57F60HxtasiXf2_xi_Y-mVmgPtCHyoz1IxwXkbi1MDUhecAFnsEUKQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/uYXJ15oHzrazPROAI0xrouzKoseka-dKl8GtQs5ds7IXPEIbSIzWhoj5diBznEniHxFM43k6yaMcgTCk6PPEbXoqWcuYztbDzJ7vlU63e4SZwgNGYonDTquMQ-XjH04x7MjuBi3OzrbyLLtZgJodjqffWidPeu4wiph9NYD0Lpi8bct2FmycXvkSxLWnO7awsZW67R8IPGr2VUpah7tsuXLqWI8Ret5FbAI1Rc8hVsqH90E2XQcG_TVEPuDhrHlxkwAsSMNiM4SoPG87OSVLNokH-w5I34nChwj7zC090kVU95gwSAVI_9U-Wf9s8-Ld5ttV9Ah7ILBTfFdLttjLvA.jpg",
     "local_photo": "images/437.jpg",
     "raw_text": "📱\n \niPhone 13\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n100%\n🎨\n Rangi: \nGreen\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n300.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -697,7 +723,7 @@
     "condition": "81%",
     "price": "640$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/ZsAyiECgLG6a9rbD6sVF1WfW4dOmv4JZ04ruThwaRmHi3pafKoPJnPoqVPGhzdqnJacenlF64q8hZxrik-Y2MrEYaE5LWpV-NBNBq2lxkX8qpoxAxfSwciuB_bxy5QaoraFBycxo-F_fAeuVaGKR88sjd-mvcQYe6U4sqT58D0Da5Vws69lFymZ3TyU3RGa32LKfZLn9ZROsmIVjWAPhS9LZ1LmfNhNvminBfxD6tRftNrwsM-n__vIB4M_G4pR8-7TSilt9QsRdV78iNgRewjDZkFMzw3GXK6RFbmVB4tZhbY60OFBITcSyaILD6vtykQhh7u6NaDy_Xtop_X-frQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/egwBRfkNIfrhkqNk1xI_O4JkccfHx79F88da0Nd5tLz8dAczBz82oppTUdZ45eQOU5Yh0KsUtQq2b8Z3qb3cV2bG9E209irpbKc6V-CZRu6Kn8o5nClxZM-IwDIa5NmaWsFvQbxM4OL0NlpoybHwYsQMzKVRK42eQtoB9Mx5Bt9ePn5s_Ms1-sq410hRluuBhMOEH1lyc8myd5fi7Az33kykedKg0oWuFvPy7S_Ycc168ashCotP2M6zfnNyAKZuKo2J99lBbv_DUj52EBuy9dHShtlTiIt0_GEtCBmsLH9CUZadBSQroBCMBLQpfhovOpx5N-NxYnEiXMnuZP8oGw.jpg",
     "local_photo": "images/436.jpg",
     "raw_text": "📱\n \niPhone 15 Pro\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n81%\n🎨\n Rangi: \ntitan\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n640.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -710,7 +736,7 @@
     "condition": "76%",
     "price": "650$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/OWkDTuw8UG8Zv1_EtoI5rPDuAh8jutwihoRvxck60Xs76ba13DimuD5X1ansDPI2tNmRV4J73MLbS3OVHLhQFa9fbKvrTi3cPmnAv-uKYEzq1DSUN-trPyPdB5g2IqZM9phrWEawNulzTFN9qxLqvAUyXFcr69kAzX91UY_4rQqvr5MPi8csBdiBdEfeul5-1peRlCZic0poM7Za1vwYwyrpKczeZXBi2oRbvw563xP82DoagGH3YCIEENXOAnExbS6i1491fDOMawrD7HP-EKzf78fVLW04cgM62OIeqmT5tQ7TiM5gHBjk-GVXIklTFUCA4N4VERDvnKV2rTvYbA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/BUEZh0OUUdwePpWnRLwPpuA5k293BJjr4koTZhR9TOJn6cIzyAsmk01n0hJUNwaI1PhcR3cJhSPcUpLrgNmCMC_rTTgqiLdX3lekTwuLwwrcA2NwkxBuFjXJVBeL1VwWVtIQU7P2qq9T1897PTzEHAM3Iryr42Xh0PnTFn5ZVNL8GkoRXiqTnhT-L-udaaBLMHlCYaTC8o_AywAyVs9_jCo6ZGY6EVkJ8RUmC8ZLPtzP3-_xaTCm45zqpC0iiae2EB3gasQA9m-N9XFYgU-w5DENbLh41wMAKJmFDW8_ziOR0zFnSJXnwK2LGPR6EEcxEoyaaz3pIlhel3fjbrj8pg.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 15 Pro\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n76%\n🎨\n Rangi: \nTitan\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n650.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -723,7 +749,7 @@
     "condition": "87%",
     "price": "550$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/l10JWzzI5xF0CbjwEZcVO_V02yCS8z4ydS_ECqNuIa3d2r6kHhIoFG2F1H0wL7IshPe_RD7zOJ9p8rFHbAP4rbYU7iPhoumuz0TrOYdT1nAwgXrQmPZh46bMSAefPyR2g2oAY2Hm3_V9wjT46mYsA-dlan9f0s807ls8vcUU_FXVslOm6Q2pmoG0ulbEB6-jVvg06Lacyeeo2RdxO-4VhZdrUO-mCncAMfvMAzvCG8YWMhynW-pymndTGNmCqYoOMtlIhEGXjl33qicCIhv2-tDnTHDWqV_cX-zXPzxPqsthdkQgv0VCtXpPbO2AzsjdG_pMB_CXmAxiUa1YgKbRkQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/EPjHMUwuM1iUo2s8B5RyFoW3wD8HQY8DEic7GRaPKEoyPDSkrvFfqgmQRnObnRL0bangK9uVE-2Ly3x_OKlAfJrBG4rFCC7OVEuRtOIPUH5AOnRGRv4oKaxS_Qgom-uj1wiTtS0g2y6_dx6DLQOw_iSkeEsT7AIfd8J_mR8L_j0oBn7f7NA2SKzLP38YqcSzbnbXvkBhDec-7D_jISWPSDo-jyVEzaO4oKjCTR2NQc0YDjYZ_gXBaMmUvZHu-4T3xTUJaMes95J99n_D5F63rYkYbrQ8S6SgRbvKmoHSFOClRTi0QjEUU1Md0dqzfmDa0DQeAMVuN9wc-mCXUHsjCA.jpg",
     "local_photo": "images/434.jpg",
     "raw_text": "📱\n \niPhone 16\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n87%\n🎨\n Rangi: \npink\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n550.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -736,7 +762,7 @@
     "condition": "84%",
     "price": "670 $",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/RzmsujauHfs-lolX4j6FpVQDa6tZ8Ko-uTENutQ4SA1ZAH-lixMjsgimnLICoqAKc6XJV3jFB0DnsUTZLmpeuay_X-05FXcUE0lz8r4_csBo0S3UQMXdP2Na2hdhkDlLoC9Usul4UyQMH9HZf5MmirRtMZ4vvKAIfvTbG2TL1V7BaBmJoCX71k3SyB0F1wkxntlIgzbirTzJ9jZ3SmpBikv_76GSO0i4dsHz64hbbkOsgpwUwD_cPwIwUwzxk8ovyrph8Xmi89UJ42Gf6JD4jFNggZjsua4er6DX3OmfXBeI4G3NW94vV1vRbAKDPzHRifjk6O04ovf0RAbdKA9bTg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/K99IEnP5t-YUSbkE935CUH-VZjb3M83yyaFwTzMF9gd8TdNBM28DawIEBZPc7AEIp6N6Jj6Muo9cQ3Fw8NI5p4M-47WVX216xxllFGv7--g0boArVcTm9urXfkzItSNLH4biz-g8-iXDXJFl-HUFtqwCzH86Hhm0u-fvkhXGmbniQ-ediwU2tU0j7fikctp4sWxP8JLj-0Wzvo3pX1_bxsecB2CkhTvw-8wxSiuY-amoCiNOK6_fx2qDik_4iRH7wseyF7D0MU5iCwd0QqH-QTFbB39lLo2_vy3vmjquZioY-agDZsQxIBkYkJXyiiCPofbBw2lKVAb5862lmVmh1Q.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 16 Pro\n💾\n Xotirasi: \n128GB\n🔋\n Batareya holati: \n84%\n🎨\n Rangi: \nDesert\n📦\n Karobkasi: \nBor\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n670 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -749,7 +775,7 @@
     "condition": "89%",
     "price": "880$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/nIfuwou6r4lklTFqNt27qDKLLwHZB1iYlvcNSsTY2g-kie6PrqRRumrWvtXG9uH26pXstCoIbY0HGDlgiG18jT47Y5jHlUbPuXsy12AMn6EAWyFA_vzKk0tYrogxzpCAjmppajVYxh8EXEWMyWVlgcrQJMaxrdfoMlKAMI-nwEyzFEzLmQuq_rs4k0xS9C5qD-tB3X_e0SxVqBYccF42izCpZENmACMJ-vmzhyLIFUBE2JOhz3r4uJNV752fv-J9TOYbBsOwXBxs0L36UmW8m9D5OMUCuE4mOaWNLzLW5Zdf8ErEZOtHun1OSaAKD_rXThQxLWpDw2c910JgbEZHzQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/j_KwmkQ9Pg4OAkQVwHyBqci2Z9ST9LPvWBcnSkP3thPvXfEWjc8redj0NI7gDxlVZmvF1VwzcAejHU5TsZqO9xs8gEqEXSLGo6g4u0Ks-OEY7k1-5ynFv_yPCT39kExl9t5L0q2vfscE0Qy15zSmJetWgJcl3GuzvioW3OOIBa6Tv1NYp-Ej7GAQAe7HDd6xSvE9wsAlEX8o8TmYQyM32FE-c-0aozEcWUF92m_m9pbxN518FdxpY8PA88fY9Jm5Y-cgCqUyPF8VLuyp_yrup6d96w6it0fLznxIg829hKUPFytLNuXf7nLJRbQ2TlT9cvOZ3tWA8S41ZtaCUlAuuw.jpg",
     "local_photo": "images/432.jpg",
     "raw_text": "📱\n \niPhone 16 Pro Max\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n89%\n🎨\n Rangi: \nDesert\n📦\n Karobkasi: \nBor\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n880.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -762,7 +788,7 @@
     "condition": "79%",
     "price": "800$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/VAuVJA7tTgzNyfsn-D_oqdZaqo0oWWLbhC42rHwmJWU2ZU_1WvQZTBoLg6UxhX3WMnluOvUOal579Cx5oMD0FoIi2nT2ERs_iRemC47s3a89RWVj5-2lU8DlNBzXtg5UjNgj3F4xbIdzDAon43raG13egT5IjWSm3IJEp9UX84ZWKxxpBMExyA2y3bI7OMny9aJtZFsxGGwBUljSKgVFF8QgHo7zmIYLWIE-SDYFPFjGxtjzpPRnK5nwL52gK8cFQysaBEnJz1kNNsF-aEFdszvvKp3ghlq623L-8Y9995QxMvb0r9Kc9rS2CbYtzZGQfQqJjOYMAl5VKrObgwgKnA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/oA4FpmYgjaUHBqeezusvtlfF3yqXHdbM0EkzXr-bD6Tv250F8Xi-ENa9b6jMdjNmA-O6c-X0JkOb527qDh266s9eNuJaXCKr9PJ6TsqEgKiw35iifztVlUh-nLVpnPadYDD3ael4bPGe12Gr2CdOubSWXFaMgUFHkn2sW_qlLfDQXTUy_d-wbSt5Bd6Ewl1odEOREEClEvqXc6HcfcdRU15o-q337n0DECNIqKu9pHtMpQ1_Y2kGU0Le2ssOersI_5kK4qiUajcUWXQPHlJOLg_XO_YYDKXD15KRaZmXW8cNlnvbUwYLTLeUkGsL1h80jJRe146E19v0rfX0EBKLbQ.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 15 Pro Max\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n79%\n🎨\n Rangi: \ntitan\n📦\n Karobkasi: \nBor\n💰\n Sotuv narxi: \n800.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -775,7 +801,7 @@
     "condition": "88%",
     "price": "330$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/GqE4IgspwUQb2-i3bhhH5J0LSEq9XEkemU_A2_yDXLOUzGUelksSHPFOzSlQWLToNwidz-7AQYff0e-PpHB6Wkco7QpjDqHJ3K31cISKadm48ZWPkOmm_5wIzy726XFVENhd6EUHmT47VEc496iCzuFIDfAodlUKyEdBXLl7eTQF9FwXcwuscek9BUFaxVw86ajR2b9K-OeJk6Lt6YnsHgqtX9l-ZVRXi5vtvrY5irrxCfztBwK6lkZ5znvWAjB2w_6ZOKa_n6SPLF2thor8Gg7w9PNuEdjG76JN72hKuGJSiA5bNqefY5fDZBD_OFE3fJWcTqmZkstO9PuzOz10Ng.jpg",
+    "photo": "https://cdn4.telesco.pe/file/eEVgVdvBIQmt0wHWru590Jd0O80J4xbdLXEsqzQO6Wz4aeDEbZwxM5gC18ZXFNDR6Tn8kMxOGrSWNt7QTgSr16vvpsRGHJunRVtU3gHatpEyV8D2iARpp6c-S5Lwkoxk1OXsuhT1DCHFBzIOwg-aEZeDocEau8qFlbhxni5RiOwdSOypiDSYTDtsUw-Z7P2iyeYeC5ZyTbi4Z1M9OAEKYhfZKOL9_tm5kqnvMTxRQXjaq6xg8iZswmvLf5iJ1l-nFv0-Jh4qBFG-RyJyQj773_J7mKHOoSDL5K1UcwNY6M9kXzPb8UosuXeg5pP4e5PKJVRHtdE3qi2VUqERExWbHQ.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 12 Pro\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n88%\n🎨\n Rangi: \nKo’k\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n330.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -788,7 +814,7 @@
     "condition": "77%",
     "price": "600$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/BfP1Udd00hCLnOhD_4YgiZgnK2SxcgeRu5GX7VXkQdqHn5L45tB7OQMYHbhTuQ8Ho97965Xv9g8f9Z8fJg1iL8fgFm5szeU3NyuL5wFvEClEdBT3Q9Ws7jRHH4HyXJDQWp6rrSnDPN-CScuxb0fhHbhSwt17sE82xbiTF6GnBA7tWyijiCfjMt8vGisbfSeQ00bheIw7pgbmuJvjy3abW1MCMTCAgqEP1gLg0BnUfxNjP1ZfCaxs6pZXqbaVA9LFpFtt0ICf-463yHC9IDA2iyRFML3S3BjGhHW9il22B2iAEWTsXjbdWqo_tI1Wc8cXkgUwEJM54WikdueDWJctDg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/ATQSQ-YDEHHG2r6ro4tYZheFMXveoFGiwY6mslp_WsOnkYUWhqZqj9G1_hUZZ9ayUjBhMARBuqZPT0Tb0H7VCHuoKK5IosIv3E0Ha0zGETvDP9IIY1B1nXMIa9LOaQA-IfNXTpQk-apLSr0JgZBxiFn1SWPEsf7MTfeAqxa3xPNIS2UOMVSKay3eOuH4VPiIbikkKgWbC8D9OQpA0bmH7mxSm00bSb3X8QTO8B3t9s7TVaSSnhmtTVoqO7b4d-ZYKlb03JpWRx0lGnZf_q7bhjz6xYtee3k3aHLQxbs7tkcvsKMEIScE1fzJgVYpZCrXLaV6X8uaaHLeSPwRPfgdFA.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 14 Pro Max\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n77%\n🎨\n Rangi: \nPepl\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n600.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -801,7 +827,7 @@
     "condition": "84%",
     "price": "550$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/sG7j2EQPUFnB5r12wpRlNf3ElSQEk9rC9l3GwyRLeITuDmIZhBpzZIE0Ns8y_MjBIcVpziZGc0zG0uSc3QY_RjuRK14j23f4PejTaaFgAMyNvqCXdc7zGd2b9GZOvmOaGmXuhIA_iNqKPkoeKkvxs0L7bDppnT0WluZxOyKsihWF3GYiFvS-AguVSX0Ysu-LCuJUME_Jk4SYcchHUCOuehg192aObeO2tE-IWKdy4D_F-4FuWWBlHetV3O9iySzdYEwb7KTXx0U81tfjbdd6fe6V6WxAaAcqGd7MVYtUlnCrg_XEkeOdBhXSzAmbtbQ4HL6-CaVdDj0NHpIUJ2rIEQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/QyTOUlJQTDKmRVIVChGxkRoIEE2cVtSLpZAKjjIKwS5m7ukwsJIPiIlcf7JbSbEjOwWZ1kEZrxqFF__cWDeE09MuipJD0n4TQHeQJBScyPezj3peBRnrdJat-iNbNgxcCb6Pbs4EBCFtyLO5TgBwfDRbAT6jqnyNqKtokKx1mjUF6je5zDIweEEqoRgxGfagA6veep1_7BCxeggz73R9-ZpTcBXvuDYfSIO_mA-S-PSvMKN0RzDIvnDPmwtuSfuIgW_6_VAEvi6lvw4TCEkXDqmGQ3OjCLbdIKPBT3Tw15OGaKK0WHbOsJHuvVW7LrY1RK9QlXL9Lw5na-ZsU3qn7g.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 14 Pro\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n84%\n🎨\n Rangi: \nPepl\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n550.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -814,7 +840,7 @@
     "condition": "74%",
     "price": "430$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/DBJQFoc3bvLg4ff0QjK2TdCdgq7KT4WGlmvI4772_CRGQz56TUYO1r11xibc0h0ce1NNtmsTQs8Y8pEAiErL1iH-5JHEHL-fGa6eDksn_3gPrx7wSEsNAdxFGJ81o4mqyUipCrANkj2-22o9C55oTOnbJ-bwP4fm8dFLdRw_GFVCCS6P_pKmDW0PfZDetXL6Gqt57irQarFwIkve8JGzpPI9SBiNeDaP8iXK_Vl8WKPJnfRZJEwANk4XbN8MBaYrgkBuww2ZJD-YBOoQQ_vHCXWsK8xN6-bbrex6r9SBzLvdeGlO9oUVztbFjYbuer_XKZQEgoUFSkFTgi_ehX4xug.jpg",
+    "photo": "https://cdn4.telesco.pe/file/DV99W5bRAWqOKqNhBXKn3HRZEn9rHm4Ubz70Nb1fjA-6sykj8x_PZh0UTfdEPPlQqvEGf2p9_VNuNMZnS3_CspSVN7IxDrmobtVnwSYYEtyIEySeydvkYo5momcQ5Oyy5R6aJcaTCbFhQobhcbZL4oTOkr420Qk8wMPy7wRtg7zzKtmYkt1YagzFMxVEf21sEb7f6fHrOI_TzQY_kDIGbEdp2Ro_PDfmbU2Eer-jsIwduzOdci4xstnRzgJ8tC_eB3_MbVbXJiunzExDGyif-sJ-_FkYqwZlAkSeGxsMKnkHa9caxoP8dNaReepfX1txF9KgYGCYNg8jNa6E3ebvkg.jpg",
     "local_photo": "images/424.jpg",
     "raw_text": "📱\n \niPhone 14 Pro\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n74%\n🎨\n Rangi: \nPiorpol\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n430.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -827,7 +853,7 @@
     "condition": "80%",
     "price": "730$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/fXFABbJlRhy8UYuUGx9yCYbxHxvLYD-daxnLEJ4CNax4IzWlz-jD-2XsYG22PlLjzLhuYZgNACcpeeh2NYXjKNBJCHTh7D_pzRAJ2Cq1HExHk8_v-VCbKmCJY4zHUG10MDI7yZI2abifWip64t5glXOQiGCQW3tqHXT4CluwciU69iadFo6TWF7l3OS3xh1aja2Hd_w9aILpgGKFgS63uDW2STQXCSanKgZ8xfKz0_ZlhgZCDnZQPo_hr5wqvpXcc8pS07FGogFxpEDYMXruoE7svyl3gxNOmjG1ZPn34T3d0mRNmbuG8M-FkiNZdCKwA6i0dSrfTtOw0eZTzijgvg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/bdWaYhwpUaWG3kRD6LDpEW2BVOcT6IITcmJWCrZpTIGlVfb30-8Kvu2G818o7txbI5up0kzdTHur6azpIRSBh-5hKeskBbJSCJJbVaoN7I45FPxILRWHsuZN_6RQlv0po8jmas9hnKJRqPMGxEoqAM0P6XCAfzWQVTGuMSSZqmFowuRI_rPlEoDzE651n-COJaG8DeM5e62A9dumlcaGXlvkhGS2hAhBK3MvL_GRjolQ-3FQWppGWSrV6bq962qU_IWAIM0QW6kNyuruO_JYQhkoKUXHjzI_AEU7Ayp2GzFLVNsyO0O5vbcW5TUXs-m4r7pMnZbINhExQWf_PdyJwg.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 15 Pro Max\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n80%\n🎨\n Rangi: \nTitan\n📦\n Karobkasi: \nBor\n💰\n Sotuv narxi: \n730.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -840,7 +866,7 @@
     "condition": "77%",
     "price": "500$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/NLWwtCY3dYN02FLbGl27Vdyh6uteLCwXtvPtpKwNTHCmK1dCtOMDETe7yFVM6CEflKfDpfmzGZ0GQXKvAyvSaLeTuj7_CfwUs0zJUNfkIyefI3rNprIdyccgz4tTGBNRAGsS0eh2nLaGBD15WW2OOy1iIr2_B6YQIJDIhpGWX_TFOLld-nXM0C8JcN8uMAnl7deIgW8wpjGdk56qCPVlFZQ2cF0DS3sCeQMZa610Rt4OrmdGoY26VGY55ic3c-KN9tcDsL3wRdtU8xLR26qhtcP8PLBemQGwfNnouXNtiYtOVl0bLBoO-m2MzshHxgkFqKlzxfN_9zamsfMgK-Cjhw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/RK1yoP16XXbRiMi3XDE_DKJum6LjJhnlc8Cb_79r48MSu1YKPGr1BH89eXaXqwp8xlC9uCmfxUrkLpTsuy0-p737MRkwwN3lZ0V_4-qiS-Fen1DaQ5jA_ACLzI9KwqUK5b6SahrTV79J0S-C8l70zaIjPZruVOB4Mgz7Tjh4krNOzIEhJhi1JyRUvI5-dxfnLA27NCWNFGIWJ2b3HTKCOOcz64T2kG3TkhnNgqk38jEEfSJ_MpAT-wXOoISaGZ0sbOUgXTh5QqSg9xRliYDds40mxUHXxbYLwLnyhCyr99AjhxoFAcxsC3BJayn5pKneiviB3pos6xcWSLobe441jA.jpg",
     "local_photo": "images/421.jpg",
     "raw_text": "📱\n \niPhone 14 Pro\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n77%\n🎨\n Rangi: \nQora\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n500.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -853,7 +879,7 @@
     "condition": "83%",
     "price": "550$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/mHz3FwN9Rz75fd56Ek4JIiUrzIN_5tz5_vttYTJKw-iQvegTKwCmOnkjas-M1sNXb_L8k_MN4e9qYFYrSRL7JL0OqCvtHxODPHzGON6CtJDrMCCBCBfe9Az4KyT453QeQT0Qg6h45Sgj00GQ6Ja2fs5GYpjf0Aj4jH1J51mUQ1AIHAOnFIIghPm9dWLHh4n3fROjyb-iFzpMxqlYZpobZPa-NKOSuV2lyuuSUeN1zee9PzZyPb9gr4VB5T2bMGClS7PXgcl8iJORWQoKAkaSRGJ0xtSOj70xpYAjj2d4D085mLdpIljWD-hXbkyODvZxOPWEABw9Fs3oj-BXOkBtBw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/qDNoaQ1W9nuPAYuTyKXzIbvcMtbush_UtMxxI9QTUMP380zySnuiTk54c4StXNu_H-CuOeqiFw3Y0-Cv7IDS6yMWJEJ8ZtVKE889GyEXPAOdEkw7TAyQw8cUesAbm8ySQf9N3_Uwjh4_Mjn8943IXZtI6H1HrXw9bL-301BMZBaB3O3W5rH-u3dG6v_UE4fB-LttMfJ6NA0x3PkWdYbhUBof-VYYdm7-5_LnKqJEMlG6l8oFRwqPjByFdLm-Y3EtehPwTvfgoFnoNQTtATfPvrQsVeKpmMw5213wpnp_2KffvPAoNqJoQlxCOFEAqULyYGXQMgi6tLpzoILLUeugwg.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 14 Pro\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n83%\n🎨\n Rangi: \npurple\n📦\n Karobkasi: \nBor\n💰\n Sotuv narxi: \n550.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -866,7 +892,7 @@
     "condition": "76%",
     "price": "460$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/eOxymHwSVSNJ9RiKuQ4kDm_BxL3aidJpU1ITP3smP-Monk8SEg_NiY3Ivs1z0jpR5bNRWzogFu9CghfdLa3ePQREAmLE6GR2CsmytcczZFD3i2g6-EcRao2eaqrnv7dRiQ5UaJnr-6eAncConUQh4HZf6AtDcBwybvKAsjrHxUNWub6UzDPr1Hpw1sk7ZMPQ5_Wsjt3OsS9S8seXwU04St3g1Wkm13GxNnZtKyflMHCrmwAWQICzoHDnh9cHoUQONVLoQazfmcJzp_zAOycOHkU5MBSZlVHRZVOT8VuaAijpxX5ojYcgF94Y-ZP69I4GZCfI6i-btsqpm_HQ8UatRw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/HqfWgdf5nDMTExPc0B635PUyxbOHIffakELHl4JguzLz5JACaSKMXVhKCXSkccKn5knt3NCJ14S2D81dulD-X001nd1eL5FK5pAzoR72sZhFn1hxSt8Wg_zrcHGdtqEwNtjkFC9WmLyxOVMn2726L33b4RpvJXplZxEuKkTBo90s_1WuNnSnu-6RjEwFNATczO-JIeKT5qjRrakvj9tYUkgUsUfr5LSnKP5thh1juD_zRCIbRphO1dH2iqqJbB-KQKvvCZcNahkscgB-K217jaDA6NY_V9uMvAfSt8o-gproGh1jDCZwBy5nxYjvH_c2zmBnbRzpH_b1yK4rZfiakg.jpg",
     "local_photo": "images/419.jpg",
     "raw_text": "📱\n \niPhone 13 Pro Max\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n76%\n🎨\n Rangi: \nQora\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nIdeal\n💰\n Sotuv narxi: \n460.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -879,7 +905,7 @@
     "condition": "84%",
     "price": "500$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/Fh2EBLWuGh2Ujf2TE5z8n7puX6izbeaSo-4i-Tb4xfEE1L6XqNVvIqvmLnLSIWDf00gScis2qTSv2hBuWlc1jAbc_IgkO4wI0uEWJO4hedji5_c9j8gZTqzJyeispGiIMHqrZklS92SuPYlFp0HdA376pzS9NVV6pFZKOXJpTjIf0oOv8my175MycqcUWx1IAT8ixDpdnzlKCocigfJwa5UgtP-fpsWTSNcfjldegPetpT6yrwe388Ojr1lIjA9IBQCsyApc21V5giAkIQjRzOw6Ftq6i-KtLJvzBmpI6QlMfusE_EW2f6zeAeHwBgELka0DjHvlq9cvvIzxavM0KA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/nb6-ao5kQGIuPqGfXnpxIrMXvTO17_lXHHSKh-xT4PvcgEoQFqMrzAodPDkecCLFJtHinYRK5nraMvrnLr8Kmee0UZ5tgT3YYutZo-Z2QH95g-IiL7p3JBaSxOSzV6MLEMrp4xLNXqB3NlaRrMSxghTI-6pOBKHbrwmRKdHLHDxiPQ-CZqllJeMPLm-7Sq41hXCumCdMDg3adqhNQqy58xHztj8YoMFvTfCLrVosoSoDRuEUJ-QhoLZEJmy2C1VDmPkqIBTGgYp0VgwunG2uwg30pAVnvY3rXeG2kpyPBfZWScjaMPcCsDiTh7z8Cy59dnvXHKdSHK6P8L5VRmjpKA.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 15 Pro\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n84%\n🎨\n Rangi: \nOq\n📦\n Karobkasi: \nBor\n💰\n Sotuv narxi: \n500.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -892,7 +918,7 @@
     "condition": "87%",
     "price": "630$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/L30N3Ur0Lk-DBjV_US7G8FCaAkI9SeZW198KHlrdWyQ-vH_DF_ZORN4Wi_E3CfRmJsYiqRmRZ5H2WAW_TQ4yWU2H0tH_c9scdU_r9XkhPhBtx9qxemKKHR1ENQ08AqsM8c5942tumjfUNk9tMdDrQjvmG-Q3qHSUE340UkXyX94knQ-YLywrxhUAMJsnpNBCdviYHdY0fDfblGnx6tvzNdnLgvmryP74g__5067uAEDyZXX4tdN81KwwcDAKUgUFkO6cA-c7KnU0kadrF4B6Dyj5w1ABKrmu9w-9tcTqfGgbl2UcKN98hOk_JzKb6viFz7z5vnRzonuEA-RVAhKo4Q.jpg",
+    "photo": "https://cdn4.telesco.pe/file/t0DDVRKZWD8pKqfp0Kb1c-OuawBeaupgXG6oQbrUBBY-ovp80lVtiknH6IdVAOPTSVavFP5kIB_1JokjcxNrtqZ1HKawizdIoukoPbnn4jhqmY3u9XqWc2TFepRFQqZ0_0OnkKPlUcYUtiLCs_Fdw-3EbNmpXYb7fKKLaBa78DGjs3usRfTUGiBh4N2aWunjSnhbCpRdnm0FDexN9WNPIW7NF1uRsywBir62suXovECnALenUhAi_Gax1uNr_Lbenrwhx9o9RTyICCkpTEnxKbsr_6qHqvUjzfD4QGPIx5vhcI8_skqhpK3QqBbG7X6U_AxUwtmZ1ll6PIv3fW9MFg.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 15 Pro\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n87%\n🎨\n Rangi: \ntitan\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n630.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -905,7 +931,7 @@
     "condition": "73%",
     "price": "420$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/GLRREY-7Yy2gVB9HLMjf6l5m8NDsVXjUXWNkEcja69woBHuozHX4CMTeckdkRXNzZPGQ4uq-dqooo34UhL7XvZhrciAQTaIUFitBk2-CXEOXNSR05-HMxkUPlJ_vI3vAioqOelmcUHgP5n5O0mvZWGuV3LEQjpDax1g0vqkirTARi-fQMbcBqZcUe4zaUfnbhFJmzhe1u06C-drQs9tYS1ygoMm8bBTPKpxiQTjNS2tjqohUl8fXyEJ7VnD9pZSGGGkMs_Tm9RpMB1BmA1zVtD6IdjJkP76Z6I8y_Bw8wBk4WWPIEHrF1bxpGTHm1JDb8yjvjIuuMAKJtjukQu3E8g.jpg",
+    "photo": "https://cdn4.telesco.pe/file/QLrbGdx-vTl6s1lteFM73LMMAqtUN9xug1O_oKlODzkNbRZmsUw0DEsUsSW789BKy6E3bkITRZdPFJ3ZhenFFYxgAkY7Iep2RJqoTcgN7aUyGhlVf7PmCuj3k4zNHaLG-G6BU6EsXL6MKoG03mppz5XoJkRafkKdN-1hIYZcY9PcJheNGObZtQl0wvcC6djOmwEYQKmW6PMWE3wfF95aCTFbqZG7d7BmhDHf4WErpqMtJKhC2DXtNVlEA3Q2XKrqL1eZWBNsXOyjRI3VxQksUcUPBIKd0BbB1kZOlUoGZKe8gtM68cR13XR_2xuW15Nu5xISeD4z1S4mi-mS2UqOHA.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 13 Pro\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n73%\n🎨\n Rangi: \nqora\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n420.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -918,7 +944,7 @@
     "condition": "85%",
     "price": "420$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/cigmoGS9eHWpaX--59wJFsuhGk2lw3vOlr80v8piBKO_lEQhg3RO8ZM1nTTu3UdzObL6106d9qFsZtZydCoZk-IuQpcODtK_JiKz8vGGhOFevhVzfjbY0zjvUsomVKOPOYuuSA5qp9SJDlJSRQ4TyeoQ3fxgHBqfxK8r0mqDUDlppTit_txVQtNH0L4Br9CKt_cokbRUEfWhXv0j-yHFy8GZxTZCfgOGhCSUqKVtXDwenDn_l9WZmra8S3MkS2xol3-bqoM9azZv_BQoAFKeTaPksfxPRMHCbMwwAAhWn5v7Qxwj3P0yHUo8Pz5yRdBgexh_Accw26T_FOkTNhAECw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/dgjhcX2J3unYGGpLb1fM5Nlsn01ahOPLTcGC7AY04OaDwfS589ePR84Ct_slL-3C_i0GObdSQtyOGis4f8Wg8r0IExUGUylM06ia19t1HtCU0MM92PHkVls6wWGRtWCzzbiTHBMZEm166W5xPPtS9plO4JiSatPzxYwWi4R0FnQId4wowB5OmFI6NNyB93zQbNOtHcjjvxrlHaKWaF9ZzRf2T9Hpz2yunDcNhxwqYVGsm2haPN4kU8ROj105L3Ggdk2j2pkPHeAagxkhS6ojpGhbVYAZiqrZyMLuT27m-hV_M3VAFtQWzFx7AUyY5ValavFahR4ZC1YmRln8bDaTEA.jpg",
     "local_photo": "images/415.jpg",
     "raw_text": "📱\n \niPhone 13 Pro\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n85%\n🎨\n Rangi: \nKok\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nO'rta\n💰\n Sotuv narxi: \n420.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -931,7 +957,7 @@
     "condition": "75%",
     "price": "370$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/ne50Axnr285dvf6w5Kx07--JUZcJnPHg9MTcXtIrriMbx5F-3AuI3opMELlYfnakauiYSRVv6Fs_c95HlyMst9AVCMnlOFmR4xFEmdL3sqQMOab4l_sGLFhRR10k1AwqrWECq-eE4KkfFhfU7A6ehdvNIZRvUetFxOGr4JALyfvJHCqeEWK1cR2cNi5FgKofIID0ix4Fg0Qc4voE0M3IKvmUoVUJPsi2-aYDxzjxHuSfIB7NCMvw6p2pel8WdRBZ0CLqw5OVBnnpyjQNX-SSSwh25RQMUMjAy1_1UFT5N2JgdnJFe4BrEkDucVFtB5IrNllbOLKDuYPRFKz7aR1jKg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/lGVgvXtgDiGu5REqM8DnOorgsATn8Q-_-sGIw44sqQCx66CTYqHx3kH-AS6voFcQetCukgI7JO0G8_BtwuPIe86OI9O71USbHIaZ6kDgZuPINcsMrTTCrY5I2zWs3-B-LlyB29GmemnSPEOFUCnq9jACLy1aYMllVH_4XVSid5-wi4YD2RpZ4uBPGmBcDaE93_ezTYttYG07UYd-J9wADKhX0BEJg2v7ywlEoYVwDx7p8Zp4oxK3hIYsLXrOPeRNY97CYgtmXxlcEGmP6Big8PqROG7N0ZVs5sUb9UuXBZEU61t5XfPVkId8qYrPXrq3FGvuUx0mZ2KoWmTLgwwRLw.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 13\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n75%\n🎨\n Rangi: \nGrin\n📦\n Karobkasi: \nBor\n💰\n Sotuv narxi: \n370.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -944,7 +970,7 @@
     "condition": "100%",
     "price": "100$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/BsRvcPKenM-gCo7RPNIcDmVBDLhUq2XQAXmmLeRuOadAAmqvoIJR77R7RedxmGAo0uBF_ZgjD5k9uU0ufjXJB_QyFG-a2j9Jar1oe_xhjsN1udldkZKZXQCkfM6J3t1G_mNNuTJWBC11eFSsZwolMhbJW3ANdhgoQ7scoGdqYOogghBsj16wak_J8P74Ef-FdvsYIeLuqjelbU7wf4rJtl4s9gCD6F9dHTZIDeB0aXaHwuIV5JFHO42CFWbGqt3dls99udkKwxzf1EmV-4FpNSrZKZdbOh7ucXR0OhYqTUw9T8TfZwbC_ukOXUv-d2PgLRDj_39CA8BLvEiachVGFA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/XXEKhs_AUxiwK2Vzly3RlRUlMQ3jYhPC3OngzAU9AORJZ1bCJjE-mlrbaP0ISOIxLqHXdxTWIB_1IGGn_Fv0SIdZRFO8DdgvdPs_0BSKFXP1yQOuSVV_dZTIr8rabLALgyLW_FY-EN3l7fh-nSwtw_qv-KppyLSILd1gMNQsY3gjlFL4ouvCD4q7elfez_f21bIex511NiFl4oyupWrKBsIJs_d66WdufCAOZxxJEwGH6q0NX-21Of1E4yAA12cB2o2bhTItxn16eG2JPZWRSvQ5xv3akN6XlVMTHPU_KaWie601oGFnzOc8mMKNbUG-tj3Ay8lpa1V2Xz3qU8GUkA.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 11 Pro\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n100%\n🎨\n Rangi: \nOq\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n100.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -957,7 +983,7 @@
     "condition": "75%",
     "price": "700$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/Q0vgU8gRjO91s6HWtnJTpDJ4wpgfouUpHX0jGC4K7Zs3pd3HkqnsqMwtdVXnvEuJMoBNIgw3LHgQOO-ztdNHfTiF747Yr_VfCAYE_VqiD10561yjXGRbpGbjCGxbgFVq_Aj84ljOKXg6odtiRTrvamTGshClFCT3tByJHrVsLu9_X0UjpTkTR_96K-_QkYqI69_DgOiHeUgl9DH7av0EoWCbUKhPHAYvl4ATIKSerk7I25NwsizWh1GT-y-Gquh1j3P82liNHSyQO1ZXGTsaYq-mUKhQ_Lr--M3EbSSP_iPHBsQHUjrF0nhnEvm8iHwLHL_Ap_P_roKv--g_zb3X7A.jpg",
+    "photo": "https://cdn4.telesco.pe/file/ASNmZsdDFa0qwjnTjF8igRAlTBrUTNRfS7hH50EsKLOyQPJPbpbo9E-QP9wgyIQi2QfaqmrsMIqd0TRrD-9B3FeqLqAXt05BsL0mft89jByb9LuJwPxCg_Rwbw95VPqRt0-ldc2LpZhpnt9VL1CxuA3uzRCLTv66K9rXBgleBe_9tX76et46GB3XS8qLk63-8T9dwrTKkzku-lPnPK1pomnxX6f9Qdl6OtMr01J0wnLpLRcCMeSsQkwfi0GrolsTktSZLmrqWuI0ZsMAe7Qs6GzgIh37ufOSZU4gEfZkfNSA-nme7Xvn4ul_PM8phaJkW0nLvIPjEPZ3oqvIe8-3QQ.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 15 Pro\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n75%\n🎨\n Rangi: \ntitan\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n700.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -970,7 +996,7 @@
     "condition": "73%",
     "price": "200$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/A_r3mZDqoxCWYfAuR4hCWhx2YhCCLrVFasjGSpOQBy-G8ctHG_PnibNbXJy0PZIsPTe15Sf8paTwZKcIv8DgQF0znR6NCKdwqz6felj2VxVvzC-61G2CpCcoMlI69ZlazB3dXgbXxeTFxI8aNTrSbWz4atyPu1e_BotrkmOOT_3dd79pXan73lcJH_lLwPpAEfYjwBvzNTkVa9-0Sz4FGxEfqhakMetcAMKhK796T_1uWu6qWwCH3RLvmsrc7ig-9LOAGOEjwQe6su1IMgTyVLncGie6pHD3cfbcky8TefjrC08jjT4vLEPS80j0aJP7ff6Ivj9Y7y3lKJfBbHeIyQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/pobbAL4xGvTpSowV71B76x3GXkdwRyZaZSl8y4vp33aymTvYt4s8nz-RD3pMyISc-WaWHk6v1Si6AbCJpMe4cqKuaPeP30MiYKnUzCvxMWrSaVlnNW2-NncPRTSlIItumSiKq8Oml5ppiWJEywHI1YuSqZtor71QuARk4X_TjXv0BTNj8I3RBWo7KCd0UehqOheB6ml5jJ7UNWZaWqHyOQRF_zSY1NLXH7YUaYo1P_5K1_xJVXEiYhS1sqq1eceJwPQp_hpRiYzUvcp4YAiAV9ss3J_mYDzTAtNkrrxlfVkHg5kAGJIPFAKUENIzUVvT7Eczc742maf1gO1sYbs6ww.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 12 Pro\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n73%\n🎨\n Rangi: \nkok\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n200.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -983,7 +1009,7 @@
     "condition": "70%",
     "price": "339$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/nIsb3plbF2ojqBvbnv1gjMhZ4WLSzGWIq86qFxIe76u4LQ1TAl7yRnv5UYPBdY3ObKVTjafM8EHk4cimJRVOSWWazq_gKj_QQDp5RwWs0KypFooqyKcj7TyRGtEvDheUjURIVfVYxNMfDV6Y9V97PSneQDXCghOIaZ6ywPKe9y9xU0LZN0p2ixkYhN3snv3FrSNqrZCfvAL-fr3GHYvsO9ZMBEuSFRqDmiYjNhYARmG61aFbVacPJ2WFc8JMxv3fNz8hvW9UzNfcisUG-LlDeqAp7wjVeHRUzQVIwicQRtLHEJKu-9-BUwwmFucGShsqadg8mocWG2SbUdLBvnX82Q.jpg",
+    "photo": "https://cdn4.telesco.pe/file/mLVxSzWLIie1Mf3qEWv9JFj5pj60cZ-s1b0QttSaSa_9YO28d0uKarNxXpRFOZAjDUAxK34E5BeSUBKXx1sXxWW7F5fcNleCbRHWOeeKawLb16Wba38pffH0uYALo6D0_pFz6WM5BNthDAPZ0U3dm1XwSX-qaKfQyLYXzMiTilYlj8oDQQ2sLmnVEmiBxY9cegk-QhZ4ZJV7dpxHvPejHh_WjFh2jhR_Ea3hjn1t1bXDcqFnrq9IbPoqriqhFpTyNA-WCGUNith8JN45o6w4p_hR9PPookoOb48qsinPFpk25gLwx3nKTOLPOtFclw2DPTOBGF-VUebQ3TI8P1IS-g.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 13 Pro\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n70%\n🎨\n Rangi: \nkok\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n339.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -996,22 +1022,22 @@
     "condition": "97%",
     "price": "800$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/SLGyBlFLtvWpHLt2eKx47fvifCq8vqa97ii6_6aU-SGo4rjH-fNHvBP5rggZ0f_cBXGRK8vVyg8DatEbrwQg5j-Nb7BhnS7gGfXzPOUJwOwPpXKkiEDOYzAemu-7z11CQ0aGKec-RNnSbi9A80xKaPlI7Diw0gcP86Q5BAeIxfTPGjCt5IwBO-qCUTDgNPKbN73-U2ePWCqFKL2YaAxSQbT_q9HpxEmCY5Iml1jbd4hN6FNCvVRs36DjqrZZw3Nv6SM8Lyf8bZ-bKCLF_fQ_tCtpqAjnWhG_-GXnuCdAZ_FY2KG8YsP00QHUC0CUKya8KESzzNn2zKYPHCL1f16z3A.jpg",
+    "photo": "https://cdn4.telesco.pe/file/ikESlBPQrJjI_PBZBdsbwlCG28S3N-1CyHMFIc1ftIrKnyLOf7bmGH3jsA8B5MTWMr_IthqMma9IJZKpMBERQduS0U0qI0f2U9aHLoWAEPwxNqq9Xu2hMajDVHihu6Dv4DNmFlbY7YjSzs-3TXCXC4Wbw0oWJiHxREtWuPvv5MhrKVU7C7dkyi0GwFClptvs1kdPVTCki2KoXHEXRJipIaxf_tfgtIv4DaMg2lIXmN7H0m4RFI0qaAOEOdDp-rwa2vzRVlD1nIWdZ3i3VqpSFInESsb1fAcGgq_60P2ps2rRIGkaF7Q6b_COsv6mO-WrJVbbj8rh_SFndFKcv8ZI5g.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 17 Air\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n97%\n🎨\n Rangi: \nqora\n📦\n Karobkasi: \nBor\n💰\n Sotuv narxi: \n800.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
   {
     "id": "406",
     "model": "iPhone 13",
-    "memory": "512 GB",
+    "memory": "512GB",
     "battery": "72%",
-    "color": "Oq",
+    "color": "Yulduz nuri",
     "condition": "72%",
-    "price": "350$",
-    "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/dKkZ1TOAlPz4oj2wEjQiwbq2CcR1pPJfuX86phVdNpLwGubJuwFUWeQHiFfDdcFCWFe_XTU-nrC1jBbbVrlN3HruQh57huTL2TQsiDJZ4ukjodIaWZV5CLTL5N-JBrXhJuEqWOhg7COawOg_3lOAq_0pqV0HaN3g077IH60meUNz44gIMJCV7rQgNzVAC8K1yvcM_xxvBWGJioguSp4xCSbQk3BTetIQ64alGOjkppw4AdeRfrhjMfcaGHwdHCyJdEgQUsuEWNlIcXr1gT5k3q4rGphjVxmILknK5YTFDk6paiGmB0Q4uZhP5FyVnWpaOOEMGTPbTmILpzPJ3L1Hmw.jpg",
-    "local_photo": "images/406.jpg",
-    "raw_text": "📱\n \niPhone 13\n💾\n Xotirasi: \n512 GB\n🔋\n Batareya holati: \n72%\n🎨\n Rangi: \nOq\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n350.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 33 241 24 24\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
+    "price": "330 $",
+    "is_sold": true,
+    "photo": "https://cdn4.telesco.pe/file/n_txk2k_Z8wiH9m4EKA2JfF0sL51dAH-r3HSJNBapwI5Fi5fwmjHNnwdNNJ7vcIX2iKbZqhRMYF0HwCFBbUpzTy12rpv6QiF6UAZQxImbHQk5d-hLdfaogdwFOCFuk-xbm6jmYN6fo12jTcMeGd-7qjhtgHXhgVR08lPMCz56E_gJfiQ6imIXNMI8INBx680cAcYn2EfoM86jWqJQno0yg3Jg-Cvfw8UFs46QPh93wkM0KuGHSaa4aljHcCrEvNOOUkAhL91YGeqHW1j6d9xvIoKlh72uy5DyUt-uJcG7ciRNaDU2-pTok0gKHtbtti4R0wEzwZeAHUmO6c4VwbsMw.jpg",
+    "local_photo": "",
+    "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 13\n💾\n Xotirasi: \n512GB\n🔋\n Batareya holati: \n72%\n🎨\n Rangi: \nYulduz nuri\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n330 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
   {
     "id": "405",
@@ -1022,7 +1048,7 @@
     "condition": "94%",
     "price": "1180$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/mC1wa7NbzZN04XHetws6yfaEMmrsM0qRebeHmozjD4hg8mkeP7wErmqF8D62hk94ZHDgDNbefClEnzGOT8dpaQXoPNi54mv9R4pcpaLmmwhH6_YE1Y7vAsnKZaK47xcBz8zxul6MhBgcztptq6aHVNKPCDuJZJ-iOdhvFa7U5H-0jnJtoboVI_iQ8NK010Mbg5Sy2exE0dGXKRJK67oCTfEo-G4HywIePTWGZwSLtgkQeXNnJwVjkGdqH0j8IkPoVNcsSxh1mPkGypw9YInaA1UGWvjJq_TVnmm9anutizKBvoeNYwKEFzC9elmO2uqUo__D3ZWg6NwTnnhfQ4jwFQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/UowCQ85OSHAyta2EhsrQOq2sqdowImzUs_CnakvtqSnvKsC899vxNIBf1gh3pG3zojZitqZQ5COAxuAFztDxuoenbWDPmJg6wgqkR-Pyn5pD9Ag06ESFBpVXc9An9b9TgLdhaMa2YzSJTR1b2rY3VRpzVzVZxkySfpFvaw82rye8WFd9zaXzbyhQoB-PwGv1ttWO_iVrNXK1buC6snGh2pHkG1aN-5EFyj_Cie80bRxvIuFkpZkV-ROVIZaN6Zj7EeUEOCqNKH0_fnYMz2NBSAgXYuu25rwhPAmisE_tLclwiFrFD3xOVqB0DN-wU-m3QlnNx_SrcHSzwWQp45llng.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 17 Pro Max\n💾\n Xotirasi: \n512 GB\n🔋\n Batareya holati: \n94%\n🎨\n Rangi: \nsilber\n📦\n Karobkasi: \nBor\n💰\n Sotuv narxi: \n1180.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1035,7 +1061,7 @@
     "condition": "90%",
     "price": "850$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/rGCuZDUF-eyPpxOXBL8WziBERK6zBi6n74fFKMM8gN8roG877JcqdDhwz0fXY37OiRGWPdsN8K9UPDw81-qOsSGKWNAuI1_4Gsi24eH8CNT0s1mXG6nUhZd168CDAb6B_xr5ErctQEFcExCooSj9tvCRPrpQxTfCbqsfXvxvibWmMdVMAzE23ba1N6-NF4FzTAyltssGORZGj9tBxyUqZUfTUbXJYaJvwg9Yxnasj1xZ0OIdt70l4EyIzVduXs4yfuOwZUNHnSlU556YWMHxFmU8mpPPRjboMmKKKmQLsIy7WAPkpzzqIPaVtPwGaOCY9W_YrOwsyy4-_QG0K-FI9w.jpg",
+    "photo": "https://cdn4.telesco.pe/file/TA4SYiy2TyqtwdqizlC2xpOabHI13pMhob8a46Zyp9E_a6pkzjYWiYyCS7QqJOrPk_jYjNZ0uo3CtpWczTKqzep9LhYgD-Fb8WDQXqoxYutNZRwyEPPP7A4OONZsQIoqkXNM3vr78QunwSGp0H8tNi8TSa3enSz_vQ1aYEqDBSY4YmemIj8FzbyvH3U164QhguFT3rBmwuSnzt6zlSoh68eZpcIQy1TJyDPZIfcS7bl_-FfdKCIPQherJqqfpBhL6vKT-Brx7URyz96NS3kr0fRdPbIkvj5ZHIM2mjL5Odh-c0lIv7bA-UrtindlJKBasy31Om9InN95Z3F1j60CmA.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 16 Pro\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n90%\n🎨\n Rangi: \ndezer\n📦\n Karobkasi: \nBor\n💰\n Sotuv narxi: \n850.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1048,7 +1074,7 @@
     "condition": "74%",
     "price": "200 $",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/RaTDG2Yb2s5Q5GVnLhx-RTyFTtY9kXhHCm3KI1BRcsgB2kRgWspOx1LG3BWSyKknwdsVfiJ-ICMgxquJ0ngyyNQunpP71zct5WXjt-UmO4rjxgt_Q3sRWGWNEn_YXKkyuV71xSpJz_8BKDtgceBVNa-xyeufWvS9BESJd5xDqHxywEUyl_tbhg4Pfm_iTai5bqRqUjjCJSHpPhWbuj2avev2TwgK6Sy4-Sx_4I6t45lSi-U-TVB_TMx1uwDtaNfsZxtpAXMgK_JscNlno0IN7kZufwfYJo8op7dFMnOMWyCJPeg4Fqm4qBP6Sw4YNaFoSBEXqYMdTFmaV2EN2hA7Xg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/h7vnPfA8vLgwvlvbKww5TzmQzlRg7YI_oK_cliGnnpi3ejLzvAZi6YWm-X6m5jEHDLrhDABPMSn37Hx5SIkSoReESpYXx46qQMko8RPc8FDKpJclcqBEaiSBr02N7Uxj9ZHJ-DdiTGFlP8mnpVlSQLwixr96AsQPk-absE8IoOtI0Gp37ilRE6ObIpR80CncC_u3SEjwc2lYdEfBk5hkyTibp-AdPwkCidEoKP-weWEDWm7iMKLmJ4nlhgsw2MsFcwwbgNRW90SvVsqdKvAUAbCa_eRTaJxpkMJ9QO8dQpKpv5J72AdboNohL4FlB-ZgMDegCSN2HmDDywylQQ7igA.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 12\n💾\n Xotirasi: \n64GB\n🔋\n Batareya holati: \n74%\n🎨\n Rangi: \nKo'k\n📦\n Karobkasi: \nBor\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n200 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1061,7 +1087,7 @@
     "condition": "74%",
     "price": "230$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/qrvoaAaDBCkXXGsv7JeOL4zB0_g43f2J2ceD6TmlXU6CmMicS1QN1FMuUAud5lI0F0Ph3SU3JefiOJnTshTDhy-zzJbDX57bRiseFRFxOAQH6P1-x3etKD6-i7TvtaNFc4TlJ1NgXPJlUy74h7VSpeNoNSMPJXJ4XpW4TtgUTp_h-mf1IKW6etx2fHxZsC5sWJNnsRsDE9lAkYJG9wSQ2NYtD4Z0vMCFanCHsEssLLXcVyHow3dZ_t4fbT3ssPKPy4-AifBz2BJWFT-Goeu6q38XeFZ4o5KUuLmOp90JocYgJtarMNF3g-KVF77dHd68UnRwWg8Vit_h0032Nyy1aQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/HGJ9Rq68CAUJkke8LMm3SoG3TY46Yu27wNcRY-aIZSoJfJqgaLjVCziL0anG1eYZ6Vq4INhQ28ZJjCBKG4dbqe-zCMwG68pljCiDsOcYjQUHw2Z1NH3I_D5Qtrd61dQgeJK73KUXaRTeXKaXYtLMFSQCSJnGpfrOkeIKAnhwnHaSJdrVNnvCuG7JHXl93C0MzUbA9gPy-jcqG6rS9uXAfAKeoIBld43R5wByRmew66qHA_x-bHkltFuvNtMp9rOTRHaVYrm-2ATrbmWbVU_o7VFZobtpH5Ht3VoyHMYaQAeDvToopDjwJdQedF9kiHLSNdXX5ezs4NRRzAIcHQDvtw.jpg",
     "local_photo": "images/401.jpg",
     "raw_text": "📱\n \niPhone 11 Pro Max\n💾\n Xotirasi: \n64 GB\n🔋\n Batareya holati: \n74%\n🎨\n Rangi: \nOq\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n230.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 33 241 24 24\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1074,7 +1100,7 @@
     "condition": "93%",
     "price": "1030$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/IHzGdb3dKOcDyh6R7hV-8XM07NAjan7BAi5trddG35n6GOjshbQ26-N_maLnkPCk_lSvgx2ud9hBWp552WmMg6ZIxmrqUsvFPwPOuRBQo3DgUC29CxK1KCvMem8z8lbC9K9oC-HsuQ0ZjTsTV-ijCLzYhrseB87Pyh6FvnKsLtAK1snyNS8PW8srQuWLL0M5SrZxxp5SYvUcI7XKHtbT1fodcVHUYoRbcb9F_FwALRtuHdrskZCC8b0YqtlYLrUbEP3XJzdw30rRMcpYppV14_uwqpw09OQSpmICUuUgmfpDEHGOk1Itf2X8BxwPXtqfvWb2Eej0hHMij_fdMryZrQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/GyQnATvi5RvlhjrtgnG2m840JYOOC1VkPJaDJiFlsTiEsMoHI7yR3cPZxHn3_YD1JDFJnlEgn5PVlPsXVCZjTrtfpxD11yiAcVnhklthjZijmYuWqhcIdfYj-NeENCpcWuAkRy2q07aVPy23giDtr3Jvs-QwxQi-Ezn3YvuWODlIxvCTMovj5rwI3gbwmyuLYSqHEZPBLYETHSfH-I_IcJ1H1y0q1-4TEbsHvKaWbIc64vlAZLJiJlBgW2_wDdgTWk4dN33x9E7XAvP8ApedRlwMFt4MWVkIY1DBEFEi6igLZ_UdO0qvWxbhFCz9obtve8tMEznEZmxFUqQ3J4p6yw.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 17 Pro Max\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n93%\n🎨\n Rangi: \norenge\n📦\n Karobkasi: \nBor\n💰\n Sotuv narxi: \n1030.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1087,7 +1113,7 @@
     "condition": "90%",
     "price": "440 $",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/JVVeSuhu5sZwMI6uFmPGTzfHpp4tTGkK-BRl8-AwL3jevIPyvIt3Xc420HjEYwnCQFZnJD4VFsM7yqO6U4dsTTqaIiUDmu7fNEpM6bdG9KD--ayO8_VQDb6hLxGGdVJ-czBeC6iIQ3DCCoUrA2u470UvlfUGBSeVTYflv9VMe6lkYgI7MZKt9zt_npXIgV5_wtjYG2ReeX8MuB5V1J7fKJ5M3fLRFMMqhsktMORuVDb3iQocwDTxyBp6dgDwpdtsSqjydnSUZocpALO8DODoKOzkzTHtRVgoCVnteiAaTR2Ij4PqQ8AeIq5cMOJdtB0FqwybUSrk8qlx7X_8VzcrXg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/k8kbvdnpa2rbwh6s9hu2bvX5iWB-pw49t_lUGM7ZpDwfu8VJ0W_er4Msgpm0H5U8wvFivAD728whjKQlITlcF3ZJF-fucRkQGioGciUuhP7BBeMQNqjr4jQvG-7hGHSLFsRnfOrdx7PvJHa9iZrlloNm0MaG9VVxCJfDco6S3Twm8NwY4ausuzVCHsKgKf_02NQPDs1MPvcLXu2fBhfEZANZJUkYrhcK3e2TNP1v8AbsIuMKZfbcdWNXb5zjExl6p7yXKPeUDdHJYLK1qJtr6Mtd6UGM-enWz9LeEuk-ujPMNM3dD4I-nEQzY6nR-rTJjPOPeOOCows1nwgM0A1cUw.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 13 Pro\n💾\n Xotirasi: \n128GB\n🔋\n Batareya holati: \n90%\n🎨\n Rangi: \nGrafit\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nB/u, yaxshi\n💰\n Sotuv narxi: \n440 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1100,7 +1126,7 @@
     "condition": "74%",
     "price": "410$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/O7Cl4awgAohn-gR2OYLW6eCwzBSh8Z833zcA0lAAjbvjIxIQH5JeimwFZIhmH6cougpCdbGf5dcJG8DQgD0fa4JvvCLX61ORu4fH4L5y0o_WqMtPrqbRQAolNJ19vyFBZI6vgxyatr5SAhotQ9mb_YjfAgeOSxn1j6SrVAVMYIvArzQsouR7HoCrK1EpHw1_jUfz4XP7FORCFdgXyYA31SfwxA12PTSQmVCIRHu6DppLgubp2m3KfauXF9nZm9f7BmTuVKMXdTH9ntoko0Tv7WfogRl9G5oH6djbEXu8bOoAFL_qZQjXCLEMryyQgRpJkINgyIP7gfihRxwDWpNTqA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/N-SIndbukB3puD0uetRNJ0WQHu7MgLymfddKksKpT3WO5sDQpo5Ndm760EP7431CYbwh0UF_7ljESUI08O8lLJoRxOMaenetct0NcIqvD42iO41cCYR0K_kG_ZadrU0g9wZvp1rXMirnkclp3OdBr2c4BeRfEBW9gahY9Q6lP-JJtZuPe-9uIlTSCvi2UNJVFg9n2jIOCjk4teidCGwpM-zwxvA-neXri_yf0RFxHx1e_VNnlQ-9fF7JMjX3-frQjN6ZrGtrsq73x5ly4m8i706qrPvl_Yg86qWGbUXjw3gp8XLTy6VnVucwnfdhrW1h64fW0QGywVMSeRdcc2GtyA.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 13 Pro\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n74%\n🎨\n Rangi: \nkok\n📦\n Karobkasi: \nBor\n💰\n Sotuv narxi: \n410.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1113,7 +1139,7 @@
     "condition": "73%",
     "price": "530$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/bJgpzikoJyy3GT3UTDld7UoJSP128PXCMUsw50A00qvDVi5Oqh0VODBDtHpY9vUq7kBOlbvo2rSl9K3s8wmOZgsuW8NWRgqTBIk4492Zw7vmSCmfiJZplt1zewaog9iuctwtdbsa7UuqAVj9ZnLR9qC4Hzi8ikPNx9tZrhkjsXwfSFfDZledUe7_TQojj2VDK3i3pJpHJ41OpT1FC-FBZVW6LfNygcx-2SNI9k52y0wnla-5OzigHrlKMOotMgcopMijf6opYvd90vKs3l9gOu2b54Siaf1wOqJFsOSo8jiOAsPUyk4WXsAJfrU1iTitE0SdqyFzzsBQd29cC4zlRw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/qyTJtXrILB-r2A-hrak5dyIXwtPtBTqHANBg5THOITk0cjaE6jpQegvcFcgcc8La5To1Q85014Pw7iK2vGmLTSAIkr7i0CqELZVAjcoFpxhcJoMLxH2kwK2OrbE1P6F6WTq3amKij9z0FyYRHfwRYDCqZIMjde2AbOfpKxjnceBsoKfXHQr_-SfQHiSf3kuGn8rPR0H_9pXANLezghr8_nXHwAYIOTKMwZqOddi_Wab7-SZaBvOMR3CYUVpmcpOzJC7Q2QLn8CZqBJIDnXPZAkL7qLG_OiamFPbyjvFjs3eJjyUdmKWltWy6U3JmLA3aQlIu1_ZP714JUIl3iAqa5Q.jpg",
     "local_photo": "images/391.jpg",
     "raw_text": "📱\n \niPhone 14 Pro\n💾\n Xotirasi: \n128\n🔋\n Batareya holati: \n73%\n🎨\n Rangi: \nPurple\n📦\n Karobkasi: \nBor\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n530.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 33 241 24 24\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1126,7 +1152,7 @@
     "condition": "75%",
     "price": "350$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/E2LkMFjIeKBfwjQh9ogduGkjOkN9Y9hKhmbS5o7Rs2O4qqbz1_FMyfoL2Yzw_03MjI0FRTNDGx1apH1RBsUa0S5ggRl-8ti2NE7eYHNY8ioMtDNyzV8RHRoiTAhzzVlXLC0LgCEeBnzdobsYPyvcGS4Ac-VxZqObn5AS7GFEdRGMXTtGWW-UFnEe3ZB8mC9zw1L8gHFdkSV3QTD7SIuXZ3EvDVRIRV5J9fSNs-10iP1BCS5I94kQUaYpf5QqJ6Ca9XSdVZY8kGUzBKggTmVu0-C9B6yrN_sCfV3rj9wExroluUoRq6LXcLl7ldmbaiYKAyAXvFcBmN80jEJGnMEKxg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/D8X_VFmqPAt21b6fmPFaS-DDzLu5KXnsAopDGFB9GTbAMyhO5NJavZJj0SSyl4RNE7v_rRWPiq9LTspahxvMnzGfIXc8BhXgf4KcpjsSC0mqwBK7ZqoM09n7Bti9VFwayyPwwx49jmB1Y4czDbuKmMMCHpPfGYlgWWnwf1dd4jt1juYSrSsZVETos85axucJNFZsCjohWH8FKF4H0HwfW_9fF-NtH0wXsAEFmSD7sDYcPNE4xoDxZMO3zGaxQNrjts9l8O2I9x2LQhzF-xDZoy3Cod7sl4RGUymoG56wQdmhAn6R6aA3bDNh7QHXNG7-KLoFYI6yIjRO5rTX_13H8w.jpg",
     "local_photo": "images/390.jpg",
     "raw_text": "📱\n \niPhone 13 Pro\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n75%\n🎨\n Rangi: \nKok\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n350.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 33 241 24 24\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1139,7 +1165,7 @@
     "condition": "100%",
     "price": "1000$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/c-EBdjekRWCnK0cS65WS7_Vp1feKNdhEjQpg3N7TBdDYCgEN7GBgfufvFBLKo3_C7LeoAXoooAzU6Z4PncisPKtVIPxPYaVNSCv7f2ryv6Z_mjp0S-czLl0DitvXhspbPLIG82ZjIuAJpS-ec1Ye4AE6lvV95JE4bTNU9uwruz6pLU2ZFcsGwkKnkbJwzCPrGui1gpwbQlJL2b7JMKiWQsD7aWhEIgeF2mYMiG50__6IQAZ_iue646tGyD2RGvtJFBW7M_oxEjH7tMhnLqMhU4MlJ5sWCkZ7BlBNU-ou6JCKdPUgUwmDlTydpwwVFPdZgjp4FPVrdJydGcLd6hknEw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/qaNj0ESMekFvFm9e4xEVpsZ1KuuvaZu3dOc9N6TRKZz-Lnv1DMHXcw-lSBssKKbUS6qEDG6ueKKfk-adXupUGk9IDocnGTmp4G-Nqk0Un4nKJCA9jC89mME4yUf2FPg9durUiOtJa3isX_ZAhRSvDczeGtdRxdxE5SJjq2yHcdQfurkKRLRr61_LWjQWv6-E7ONd-A7sEoH5orRbZohXCDnai2vDZAHLdyIBbOlYpVYvDty6z36VMyb6QYqftbAZmRsVTa__Cqxn3PiONnZgBudkmfryS2ZXZWWdz33I9DaO9WqdZJtVoTiA7T313ftmYqFRnYuNpVvMmiR1k4OI4A.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 16 Pro Max\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n100%\n🎨\n Rangi: \nDesert\n📦\n Karobkasi: \nBor\n💰\n Sotuv narxi: \n1000.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1152,7 +1178,7 @@
     "condition": "90%",
     "price": "920$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/M_9FfgHJQbOL9rmjtN_spi7d1UgFs7ZrQVddiWGSWLLBlBIAtb1QpQOlf9oLChDc5hp-McnZDCBWW8vAuBILSsyJJ5NjTLKgRwykJJ_quh_5U95qHs8pRwsWhO7HtnpRZn0hTcGKzwc7k2Cu0sBubqVwUK8q7wfbdQDhrvIigg6J11OW364OLLqpweLapa3NnO5xVTeuwmrWBOSfM4zoMfzrUdx4bsSwK2qa__x4oX6wJ6nV5m5COM8Rx76ocCfExVSYtg9a9jZeYetrg03Cz5yGZtdRMi0hCPX3bA9AFOyCGDQhSBLxnWF7bd5DZYFWh1AApYXQfLdTEV-Jb4W5dQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/SKjClARnR9KngitH1WXBC-eCUjolbx3hCvk1YRbTz_aWnE99MSfj4Q0zvOOlTxadh_vQvoJ8nEiqvS4jrmMu7vhcHld4PAc1BInK8pwej2jqL6V-3E7Dafllr_lVc3uWfynzmSvsgHMgpfV4dZM8QHZp2BsvhwDS047Sm7KFayAaWkXLFwj6o9uUg85q_2N6kR9OgopWyz_69iHDBbDkOFg-bid_0ZhgvDMjG9rQ8ExZahLSDNmyUsuAK7qznLUPsEz2FL2JaWW_V_H_EHNi1FuwIUeVnGNFT3P3SQ2_5vkzQE_frH6DcwWs5H8ZCzB9CGxK2LXROUcETq_WymxHYA.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 16 Pro Max\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n90%\n🎨\n Rangi: \nDezert\n📦\n Karobkasi: \nBor\n💰\n Sotuv narxi: \n920.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1165,7 +1191,7 @@
     "condition": "94%",
     "price": "770$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/FlgTVDeOmRiguXVu2UizZ-q8fsev7bOvh4JyCogYAkFDzNVPeV5IwdULqu4EVMpJmoIuHoVD4c3JONvGpIh7gcFRDv83esAVe7ddK0Uj0wOrcBp-VTTmr490twUJcKphhOqNjJdx3uJGEN4CQuMEJfgweF1anKq2K7MZugcvDkLs_iUsfgJ_PrUzHo2A-R0b7t5Mn-vcyrhKFXs_VD8KrAXnTWzaG0BuPeqN4QfN-6cPCsrCA3kjNh_Lm5kYPjQmoMoUoPCcYiVgTN05mhUhq5CX19YoP9EZ1vnASGQ7A9yu8PdfdLUMvQQiHIvQ6P5VNBKygr9-1g59JkUm8qdZYg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/V3DGxRvujrtjXZxt8bQ7Bd9oP1bBQEYgtrx69U9QyZevxXe8Bp8U-ruT3RcGWegQnXrzD5R21oPMg_rBWlcWrpPWheaKXfIkaj3KCgpYGa9t6vJMBkFsv0vzbnGBTa2U5F70j4UcH2SBhhPtEtrLqPdezhdgY4f_-8eB6mek3X6Zq2K5BhxIai69DcgUowI1sUAYs76tGmTiN01010XsQoFjsZI5hovLtm3YIhitwuud7jdZz_QTpKrLVC3_7vqIHHuBN6U5xR0AbCEfje7ybJM7OOeroINJnxvlb2B2SPuR29IBHaXf-R2U-o5x4SiUj9HlEDRewa47Myurv5LF4A.jpg",
     "local_photo": "images/375.jpg",
     "raw_text": "📱\n \niPhone 17\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n94%\n🎨\n Rangi: \nqora\n📦\n Karobkasi: \nHa\n✨\n Holati: \nO'rta\n💰\n Sotuv narxi: \n770.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 33 241 24 24\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1178,7 +1204,7 @@
     "condition": "84%",
     "price": "630$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/Qlzv7Wjg0hniE5Gjsur7rQleeHD91jQ6sSo6R9QSKt05qoDLDbYV2r8PWxyGtqJV-9uZEfZqNmxyt_5GmtqX5-ClcG9ri0XPOfFAeKVraqkrQpUeWJCtAPceiunEtyg2C3-P9I05c8uxdJAhsOZUQG87aOy1Vub-TZMlLbAlrcOPStvoHNvnTeos23K4ducj-OzYlE93k-BYHwixPQzmcEYJ6_5IhYD8yJoN46-EuYv95aIjxHV_-VAWQQQLnCoqvVjeEBw0sXhxU2dCQBx63fsQ-1ptF2LTYqdzlaw9Atz2_PxTkpBJDmKFHV2uINC7hLd5e8oyh_fMlrhWHGDxMA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/XtAISAoURv2ebPsKSdVNmSCvVaU2pGvsqX4ttXKzFrL-m5xIqANgT4naN2GPoEhUZ4koZK3I4_XVQNKefUz2JjeTEPvTerUES55-Zx0ikbB5_l5pjDoD-LLZcPSfT55Rc5zFmVx0QQ-JGwu9Pp34UapJZ6heLLNjm1WkWGt4ZRDmaWP-e4LbzsrDIbYxqNFubXNek_tb2RvSe-wgWCNKri7PdbFKvNZMaQb7jVXEDcCoCKhW5b9UDBPaG_9BIf8ghkxu2XXh4M6FIymKno8uCAIfs911a0VepMwWdI0K57WCYA6riWXPgh2Ni-wDQBQeghWgtyJ7c3TQCHpaI1Bvyg.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 14 Pro Max\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n84%\n🎨\n Rangi: \nPurple\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n630.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1191,7 +1217,7 @@
     "condition": "85%",
     "price": "500 $",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/jkWW9IHeC71WRLcj7W0_DvNIrSf_D8AcASL277XUAVCdPHAYxo83s7jessoa3D_gjsygoMjNqdwQYcXCi6O4ArXDTgFBQ43MUkGUMI4z03YCElAugeM1FhvzNVMHMF2EYFgGBz4-vPjukgnn9mbxkq3-1zq6iK1OGiQNN3aEAZqSw7c-A5JELpkmOLu6p6-7dnBjrtWX659Du3WQrQ1BxByDcBpaA04viZi3035nskI1kQM7zGX-0RFQeoLxzSBBhHudvF_wO8hRRvBW65YJa4s9DvvNxdmKvXJHPaRhToBz4Lqy2LPgRMubGDCzZPs3_4IQQNQCLxtHZsxAtCAj2A.jpg",
+    "photo": "https://cdn4.telesco.pe/file/EJCaAX3EmgeI-tIUVOT1nTRjjx_o2HHi5BIWyT0yIroMbn-WWle1o2ZEtZ4wkdmlUpUeyMraZe_FVYkfR10pq5SE6CJrKvMHUV_mK1FJMMJ_9h8kyDetGkS1WEnjzO8NFgT09qrQNWqpmNar4VRdg2Tu6-38CaUEBeyQT1DRhDLUmOKz_rFFsYZsiQwRKGzmcVs7dxCQyZQRT9LseP5NXPKhNKo2PZ2ruaY3aD7NuR50EgApfCMKJGUcfeLh85NbR9OpjY0Fi8NoHGJ-XrKpSPKetPLS1D-rcBKwvg6C7MpKAyZ6RWV9c9duDAkIOtr8hlcvYGBTUXMPDrPN6JNgiw.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 14 Pro\n💾\n Xotirasi: \n128GB\n🔋\n Batareya holati: \n85%\n🎨\n Rangi: \nQora\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nB/u, yaxshi\n💰\n Sotuv narxi: \n500 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1204,7 +1230,7 @@
     "condition": "89%",
     "price": "800$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/skmorw9eHev8WoRljikbJmcSdXtQYAFP7LaRhZW59Sa95zNFTFOLbMF33YI2gP8xfrEYDrbxiZNrNSBV4tfSKbJQ2jqjBzsBMoCuzGQYx-fQqPmr5J0jE5O_TIPVZsBf9cnV5kJ35sRDc8h08BDqAk91yUcYjHT09B8dPJfvUuu3sz6ilBgTy1oMVLH_c6A4aNTKC1_0ETKa7lEbhopVz03g3ec32mh5kLH1VLIYPCIV5G4oOQY45z8ai1CtuPBc2zPZ1gs0FvWG460u9Ib1o0sCtK4U2LdNJ2FKAm1UxcwV5BNAgXPMEBxFucvXGxJoidAxtRPj5TRmdI7hSyWh-g.jpg",
+    "photo": "https://cdn4.telesco.pe/file/bFGHj-s2rQComYb-pwhgcw-FYIa8D20bTFs1dgtsYVKwdbNUl9NdAlx_vAji64IPD-x5utNWHlF0jeELVerU0peTO-UVqWazkx-oJb2SZiHoxmJTmRk__GCiY4DQM5oEwugLT3CJ6mXBEQ3fRp5g-P_67Tdlbw_VWFhXnhlegz_oMOWZvOHN0z-QVYDmkZrDUnXo8A-cF-0d5_ok-726_ymGBZNa8LsBlmqXCljis0Y90lXVc6nxWYv3ZexoohXjfCzpGfxborf1462Sjo7TjBuo1-p1YBLf_8AwIX_fbhqQ6Cw2RkNRwEX8ZdiQ0AsJhioC9acu2w_ZA6xA1_pdXw.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 16 Pro Max\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n89%\n🎨\n Rangi: \ndezert\n📦\n Karobkasi: \nBor\n💰\n Sotuv narxi: \n800.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1230,7 +1256,7 @@
     "condition": "86%",
     "price": "340$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/Ag4ovURp1P7wsLpCOE_h06uaGlAeZRM5zbRUr882wWhZZY4pcaDOAemPpvVoTq9Nl4C-qCPaV7UjD-asOO9BADfGW6bMfFFZ97dMHKanV8Fy9eYkubgoEzoBDqfayVfxdDE2GLHZeYISrPEQFFBgg9feWKCZ6wSPge3L5Ca-btELYBR-DAU-fHDF9ZStzoD9kx4GMO42jXbOK-vDSxA8saBZBdIU4iHRMX3uwbjVZVFaQXaD-TTJL-_TIHp9d0NsUBE9hc8j_tuIGrGkJe4EJnsr2JNTqFOQfpjUNostM2GIliSoA0Nv9rXO-BvsL0N3DsAxAGhBHIWTwtrT3mlw6g.jpg",
+    "photo": "https://cdn4.telesco.pe/file/nxS26uUcV1Y3MIkdWc5Pzxm28PKuYlIGtAhrk6LiKhtr8B8tZDfihBvvU2CGs0Mry-VDJszoJCUsS_1cxh0RbUNk3CJ-xgjkFtJ75TIpXWG9t9ZcOqI_Nq-WB_uB3QQ4afPiy-xISCdQdkRmI07XJafzN3tmTaWV_tCm0GJsXlsZL_RMbUhoZjaDWzQ527PZZlp54-CZ_9b55ex25ng0uEZKflqeR9lQ2lV5sVIv3XDZm3ivUC3yxHgr8dZG6SQ9pyBDkXvxyiu537ptM-MtuR4yifFNt9KrSRLUtv0CMUXJfBFQnmpxvYi4T_fLTQ3rpXqOqtD95tI2lOnfzHdMyw.jpg",
     "local_photo": "images/350.jpg",
     "raw_text": "📱\n \niPhone 13\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n86%\n🎨\n Rangi: \nPink\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n340.00$\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 33 241 24 24\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1243,7 +1269,7 @@
     "condition": "80%",
     "price": "320$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/eTxNs0jPOLNgvYrtWi7x0bRLDmuIxow3j-Tbc0KtqQK7Owkcr8C8eWXDcrBNcjWTiAQIM9Zv0WRC79HLkdPkONUW_bNhkzU8k9SPOM2JT8klAQsMXtHK4uY_76DC6tLnQ_LTLIML153Sr7HCIQHk_gNXgGkUUL3pk9gmpSqltwd5jMMFKe2dKOAOsGS5pZioggEH6l9uYqihbM1hr0AOq9gGMhbdrjq5sVlTVHFQz4xOB0uy87KUMHl9-_9ThDNkn4bOEY10zNd-IFFrLlN5weK9l0x93xuLp88uYLjfqwjxk4H8dqqLWm_VeMuiIHIapfWYVT_aV9Bi1mwZjmYYkA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/fAo54MJpBvK_Krfye4Bhilo1cirwxu98Q8CliteZFWoW_RVtdZYgMdohmcX6SqR1Jk5fKu2qrGS2ZY4KP_R-td-SV-MC5dyoO5ERwjY43jrvO0wVntRr7_FWOq7BZOX7_SduHKq6tO6shc_9HsCA3Pp4OLQ6N5CkeoFFaqOvqnzEsmoT_qQQYhQhWgSNrWkwyDLxuN9o8i5mVX4x0Ceu8JMDBFteZIyA1MhhL2w-v154NXRjWBlukBnDI5a5zeSrykRsL-qxco-V9ohSKfIS69wGgenHEWlvptKl5qeQRrgYbDOkZcUwie_iwxE_0lTx8Xe7BfS62Ud7i3PV54AaEw.jpg",
     "local_photo": "images/344.jpg",
     "raw_text": "📱\n \niPhone 12 Pro\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n80%\n🎨\n Rangi: \nКок\n📦\n Karobkasi: \nYo'q\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n320.00$\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 33 241 24 24\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1256,7 +1282,7 @@
     "condition": "87%",
     "price": "700$",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/MBND9M5skwxQ1REhuSIhDX9xISM05coFAPCZAdjMboYzV4zTX5l3uSi6EPejssVHf12FFQv9Un1czvMMvsu0NhPU1dKioXaQdIIHqnVOhJ0SPgYMKKQkQgFvwGF3jAhTRFUIC3cYRgPNG7DLlweoSOK4Q9wZEucVM4v8AXnJz2Odcu6A1OY_bsOjQFdD8o4YVa_EYWNzRf5nim3VtJBwweRONErqvaIGRYFmcsX066xKaMM2mXc4V6jswMnfUBM_PP8EvwycglA-gfe8hqdWacqMEH43nnOezwtVVsotizg0Pu7AKhd9_cwPwt2iUKRNSyF_sR5NGe7ATPYTk7QG3A.jpg",
+    "photo": "https://cdn4.telesco.pe/file/nkzGuZU7XILCmm_JeiRDRSnZX0nwINsZ4fvCsmpZugh4upUvQA7tSJWUUs86Jo7n-5GOYBrCsgGje4EIWpaqf3HALOScSZw8thbyboDMgFqorRSTbcEKF2ILRhDXAF69fw-fxA4faOUzKOjTOVuZt6p4UOTETYnge52WyQAoTE2pqr4Gw6lyv-SGiJkARlNaaLtcjIgooe265KJ0JqdF9ppao4JoezXutfO2UxP33M1psF6-jQh9KmlW5huY_CcFURZ4I448cAcByLD2Ckcndlc3qdRsXPEcH-iHXo0H_vQhpVtCOsKT4bLPq4jVk4pV25DnRP2niP6D4yKICm4qLw.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 15 Pro Max\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n87%\n🎨\n Rangi: \ntitan\n📦\n Karobkasi: \nBor\n💰\n Sotuv narxi: \n700.00$\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1295,7 +1321,7 @@
     "condition": "A'lo",
     "price": "450$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/SmI34p4l3GoXrpVBf056rbwdZiAMjCnulcCgP5PLQbz3FFu57xVzFhLOxGf3M2kHZplz-mQ9iuhk6Q-8Vv1JT5nMwewCCqqeucOJE1uD9KtTFbU3u56i9qkHS5H0LRMFNEsceduKRUgVBtMFng4AtvQdmrbxSjAp1TuP9f-gAe6pRtA8n_la9xCwtmCVrwxthPfdbc-P4A8bZNP0-Ms-ib5Fpq7fiYGf61szsse1sevRp9F5C5sMN6cc_0A1VgZt55_UsNRAGMfWbssRfVMp-Szf7MWZcED-mC9KO064gmK5L2-NadLE3svj3Xt3y-89ZNp7bHbhCLL9Ylr4KS8S4Q.jpg",
+    "photo": "https://cdn4.telesco.pe/file/rrs5MMMzPvOWf0Whyo5xVjmHSa8IdEw8niR9QkYgZ1dYX7EC0EP8y3V8CwaKc7-e6h605PklmJk9UftnTVfUfVlojwkFK93w1ad0SrwPbdnDvV7lfZ_7oCtWhPX_ewoZMsba0Rp73e14BqIJ_KzGEiLNdjnR6swYndPeute3mXsrJWTst6zXmzBXCh7AAgCohvKQIC5lN4uJh-fRm-NmnxdB3XNIp02CdT2WkWjEHPLO7KgXlL1sZ-jxGhTCKgDmt9EO7Lg_RInUlQIOyabQRHDK7wFtKr9EzT_LIy6qu_L2Ftvbqc39z6a4AX5nk5OeY2BgyyDiiO-npbHl98M2nQ.jpg",
     "local_photo": "images/313.jpg",
     "raw_text": "📱\n \nAndroid samsung zfold Boshqa\n💾\n Xotirasi: \n256 GB\n🎨\n Rangi: \nTitan qora\n📦\n Karobkasi: \nHa\n💰\n Sotuv narxi: \n450$\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 33 241 24 24\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1308,7 +1334,7 @@
     "condition": "84%",
     "price": "520$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/lnqAq8_3FfJzTklaeXld5uMBSl3CdG_i9sfujkjcYE6atJ8XqnzHyL2raNeJik6ttgOHIt6dZxMQCjxHUgxQSzrbPR6gi3hgIX10QlNtrVkdzO7K_8WHCm9h7B-tfqRJeZm40DaaX984_xUpIJiS1AHuxik7Yc4GPKMiaM9VzqFcQ4ocQmZkUUs_18-mBQ4b0roeSBdbJ3HOH9QhhWcoxUBk2Z9giJX-u1iCIcUftzAUBdWSnVev9ebjjAYyrYXmLX0soGB3jiNwfHXMktGuIbpoRCII6nRGuo4SmsGwmS2J6eJ-tD-Ay7OzJEXZrlWc7OrLSHJWeSz01EWqF-B12w.jpg",
+    "photo": "https://cdn4.telesco.pe/file/DWOyfbyraiW7cKUKHZeSQYZKI5_guYlsojpBx10MHYsGVx96FbkbNjSMSfgLH3wo0E6yi9iNL-CyFJ_XZAIfygIx5NeYMF5f_vIQju8ZM84hajpn7sYNSmY6T6KvkLcbyTx8HzhbcyOt2s6IVicjxryQgUIlYPEJtq0DGcC9FwiQoyknCIaZicqqMdlGkXQ9jkeeS1lPkXmS_fj4BRVXFKxrx2q2rPMN3Nz5RNiC-vroJRVAYF94S4erOe27RNy_xRXK3b7RpXoUgV6xa5y7Bza-Oy57iZCw5r65MNYs0Hk2fvqGIcE5Q79_We6yTilHq7g3r1L4mVZ5RLmEexj-aQ.jpg",
     "local_photo": "images/302.jpg",
     "raw_text": "📱\n \niPhone 15\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n84%\n🎨\n Rangi: \nPink\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n520$\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 33 241 24 24\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1321,7 +1347,7 @@
     "condition": "87%",
     "price": "500$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/ndtavG8C2qqDAIMQE7nx8QVp0JcUAETtaPjfF_9B1YubYjOX4HOkA8bJNIlOWWV8Ug3eIpApFzgwaKxx27hd5YTTiTcCSDOx-8VlVd7wcO8E3xX8yukYsRDN-En-EwQJoSGCKSZB-w7htep7jiWiqqId4XleipqbkiIK1ry0caWAc-64VxrfBiDQIYQorlZCX8XEf3_J_-S2rplapK_7yS9uYionXNk6OWKM_sY1_OXhRyHmHJjDPd045Y_W4wuMmA2RQXCg7Kf1sKLWiVYfxvPOHT8EIBbbZEQkeJ82ZaypwAdtUBihmFc15lTR2MYKGWOQ7X1U3lQBxTtsfzeXxQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/vn9xcy2qeX7bufe-Hq4nICXGoexexzKHT0sgXges_WPO6wTdW79TDjKaTL0Ccdk8LxzJudC1bc2OzRgk1oNV1AIZTyhPJy24bDLSuaXPObAAQEtHLdcS2S1AKT2jmRrdo48WoqLNQYG75ZNT2CNn-NljxE9aLRniUyMmAL0i5wyhFOwBXmy2ngSldknja3b-8p89rnNUoSiXmhbdZ1TDccVdhe05yDeWk4Kf2q_YWtAxT6Y1PxpyTDE4BS7sQnJWlx-nHWclqFz50SC6R8gLYhyHxfU_qm3K2psWovCbOlKMaU5ewcai7pKLrKb5SgCoD3Gw_cTdnGF6yTDC_jrTrw.jpg",
     "local_photo": "images/296.jpg",
     "raw_text": "📱\n \niPhone 13 Pro Max\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n87%\n🎨\n Rangi: \nKo’k\n📦\n Karobkasi: \nHa\n💰\n Sotuv narxi: \n500$\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 33 241 24 24\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1334,7 +1360,7 @@
     "condition": "89%",
     "price": "820$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/UMaMvkmzwfeQnS16lcFHN9LKdml0IkGCqGWOhJ51A0HVCoTedDC5D5cZx409udtc5LR6krQER4WgavCIZrDjbVcP13MbJy6B1KxAn51LlvAaBw50ZChfpbD7zBzihw2CGCRuunVZKPcMg5P0i8Ry_6XU4gE8qmIWhk2hzbVlE4qQfYUfZsJSLGv6tQuudZVUdxLWGSdKZ2i5n7Adw6HiBREe9psPUO-s4Vu3ayd3y3YW0P0Ld_lF_K6Vms_A8YGCoUNPYe1_fm8O0Gu-QYdZKrOAl2p_lKWxBz-Goqn_cLPuFjKHUrf_u5A3uAPP_nS1fMEimZK2OeOMXhun6Kh9tQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/Xd6m886pw6tkyXyM3K0OsIMjRPTifSKEMo6xB1X4xliOPaQul0J9uDV5LZtNKCkjjofS3IYVm95ChrTCs9-modCIouPgtfe6mtjJd_MbufmweoZ9_-znNLjBUW_52Q1BAih2za01wzOMYpgoJ4I-YwINAzmlOTdzfGcTJNh5th4lYEix2ZJonQ7OcC_3yoYMUcclX-WJ9p8iGSVK-wl6R87plCxRdFTZgzt55eBLxc__IpBa1yVNpU7jgCl_Rps1bpSmfRDUDsLE8jfpnHnTCkskOehGJnaaYLP1i1rpadkH4u19jXqzYWM698i4ino52nmIcUWxgUsGxn9Iy3UjZw.jpg",
     "local_photo": "images/293.jpg",
     "raw_text": "📱\n \niPhone 16 Pro\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n89%\n🎨\n Rangi: \nDisert\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n820$\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 33 241 24 24\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1347,7 +1373,7 @@
     "condition": "75%",
     "price": "600$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/crg4hqqSu0ddKNNQsb9inD53oSgHQP8hA4gLSMYZxdYYheZlyEXFHoOrR2MZHWB2poscI1rVcBAtaaX5zbLWiGyHY6IJKwFOOr4o2Hn30KOLlOaOyWQA68iRh9yhm2Yud3LmiVv5_RyEvaPxu_qmu6MKWIGCtVvf3X_80XK2Hj8M25yxsA3o9-7rr1CrG-DAXzUXdICRfBjDy8MYBNPM02z-wHCGp38QQsnO_4J7WlGfXPqMGfCuIPMPVgWZ2ZXPGM5fbXvNjdoff9x2oJ_IS8FY7BB52RsOocYUvlNf_AMa8EoO8Ig7dleR8gRamz2Qqg8R4HGPowSoghmUx97WNg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/B3_nU92rxnkhQpEBteZRAUPJnQsmjWYkG6L3zmUgv2hggZfw2FQ3caaFAr2aC_JE_ag9RGmnug4nXUlQsNFlcdjhghpZCVocTzT87_eCJ6o7FGpuRK6DLLfSvnEhfRLlNaaVdohGYff-WZEo7qLXdToHVpzHmda03JZ64f9cJ2RfYPjqhkb-FFW_NN3doel9vdPIu8CfLV0MThoLlrhCvBGT1ZAoXpSho3bawMxf8wnhWSvtH1z4qyB15jCU-CGedtgGSAxCf4luSB3NW2k5G5P4s3SeIKR3CUUiio7h12Nf3x0jl1JB7hU66XuWlncgp8trdxPr1juxn-r39Tb76g.jpg",
     "local_photo": "images/290.jpg",
     "raw_text": "📱\n \niPhone 14 Pro Max\n💾\n Xotirasi: \n128 GB\n🔋\n Batareya holati: \n75%\n🎨\n Rangi: \npurple\n📦\n Karobkasi: \nHa\n💰\n Sotuv narxi: \n600$\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 33 241 24 24\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1360,7 +1386,7 @@
     "condition": "77%",
     "price": "560$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/nEmHOo2JLGn9EFXM9UsLt9ly4uxVcLIuJ0CIMGWZ4vHfBDqwTsYmdNvn_IoUDZk1reDsahRLp_HEhKJf8nYf89gBj8zz6Z5cqxniq_vvF0QZzlpC_vjM4GctOZ50kViX4ANNuEDZJNIvw-HTGj9YKuB79drGgstYCGoIn0co0O5vFHrDh2DiM_FtYmsfufipAObBGwsWgh9kUln5pX4AxbQBTLVx-DQoF3RVUMb-F08sVt-qJ1-M0d_VKQIgEnJ-A254DK063de5mB3u-Rl24X4co5jeOC9Gs65T56Ul6yNS5w3OZ7KtZA1jBDJDDeXruMjbEOrxAJoTIazpx8YMsg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/qZ-J6Gk1qfh7w_HyaXkn3uDL3CgWxhD0x_KZ7BBJtR9kq-sQTLHXvwa45ucRFiPvqFOKMJgUvbQ3g9St_IrgZ_hTpDX-DannXMJYxZC5xBne76SlL3EoE-fQDKasi5Gi_2-5d_RfvSJRM-p4CUjqff8lUEc6xLieQBWaCFAF2dlJV26KIyMforJT4JX1tiuEbv_VqUWoghoZMPykTVnppkIG5MJ2kDwboey2_AhErzoQbRPfMPNKCgBZ18boQE6vas9qwXswAh5Bb0b_BcXSRuwlW5C-YjxApO65ClEvQNtSsQD0zsVhyc6VTqJ9kY0NaBIkx88Wt2dRnvwg5-7J7g.jpg",
     "local_photo": "images/289.jpg",
     "raw_text": "📱\n \niPhone 14 Pro Max\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n77%\n🎨\n Rangi: \npurple\n📦\n Karobkasi: \nYo'q\n💰\n Sotuv narxi: \n560$\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 33 241 24 24\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1373,7 +1399,7 @@
     "condition": "88%",
     "price": "870 $",
     "is_sold": true,
-    "photo": "https://cdn4.telesco.pe/file/aaXNeJySv4-SZ2YHxmjZiaQaHHRUBgeDiKI7JyYQuHxv5P-AKt0BL0-Yh7R3kk8a0LMiOBgRksH82n2u9n6JCudXch7G0Tas7TQMRROUDxAi30HUTbW2kovNIyBJ02D1wdkbzsugB0rmSG-y8qZyOrB6cuVH6m6d-7zHJb6pDfrv0X2mC1Jn-CFCFKa1MFK-jnkHLgeZh__BJj-3SrYhUdVqhrYrlHIhDgqzySvF17WeeByGMR-w-SkHECNKrOc-hwz4R1r7K8OfCakgT908HwNrTKj31ot29YvlVQgdlV7OI6fj7WVJ4xlaif60tp5_Tx8mFQ2E0QprjD230RURkg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/OHs4qcn0eeZjmlKH5_3w_q4jArKMeTWmwizN_WE71tghzdXezLd7ej0_GC7DXQMZwoy1h-2htzb1Zw20jBLvxqwl_--tvXwkso174YazXEwvQAT8_xzWmQ8vzuCmf5ywEgtRJVpYwlh_SwE0cNpzB4pvjzQqJyYgYSROJCD9LdkIwfzEDpWUrLwatAaQWsfNGVv5fVC8nM-llxxDcBCWFgNBh5S_rvmeWN6oeTzqjP_3ZjrShe42sjTP0mD-IfJZqQwAA_aHRnjalKntpDNYVizzOw4qXAbCcCNRiUnmxAVu591iRjwmE9HVPuI9HsGSjP39iEynruK4Wc5QKBMT8g.jpg",
     "local_photo": "",
     "raw_text": "🔴\n \nSOTILDI \n❌\n━━━━━━━━━━━━━━━━━━\n📱\n \niPhone 16 Pro Max\n💾\n Xotirasi: \n256GB\n🔋\n Batareya holati: \n88%\n🎨\n Rangi: \nDesert\n📦\n Karobkasi: \nBor\n✨\n Holati: \nYaxshi\n💰\n Sotuv narxi: \n870 $\n🌐\n \nBarcha telefonlarni ko‘rish\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n +998 94 004 42 14\n📞\n +998 91 004 42 13\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
@@ -1386,7 +1412,7 @@
     "condition": "93%",
     "price": "860$",
     "is_sold": false,
-    "photo": "https://cdn4.telesco.pe/file/t_UR5KZ4qRu0w4QeE2FVBsqLw5nNwtsKHTWoGY9KBrksSueswOENgrOfp1_yA73PkNhfmpCT8HCq9oJAgFWSmw7_bDZGERudWur_RTVsPv3nPLZJL19fThnGlNuMFV_rMeJm2mrtNs3-Mybl0r1gggC5TI38W_QlGpRNklk1-aWg_g7gDwO0_N0aS0YscFIiMsTe6YfmNyErDA-yHiOzJtYNUCL-YD_-kwd1u2z-o0oirZwUljxV-uiw88a-LtdnRMhxigfIY3Dd31XYvcMyH0OIGHrY2PumQzZThkh3CuVm5ZGGzMdW8hyqSZYH1N80fanLcTmRQ_D9PpWYiAk6MQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/WUvFxsS3BM_VffnFdH3CtnAd9M6UgzcLlPzADGS8wPfptiXjtetY0_hZCZf48fSGqN_vnXaiHwSUJy-HCP7Sx9FmNrfixVSexTlkwhpMmmiqjY45TXTZsiEQYCk8woOwMCXNo0Mi36M2Vjpacw-ZUc9ws3H2BPIoNOHzfNb9U2Pue4EnTF-35ZJA9FS6r4kxqdRkS8Yef-3VlbuQccKimD2uK6GCmS_k9EYXlaJF9W8K_NIU1s6_Pq0wUHJ3gtHcN3jqwYqcj3IM9DYGgjK3Yw4LvYPSjhiE9waAZNyRiISR29JjJAyOfF-diYibOpZ7dePSZuRZ3EedDmRh7aFvHQ.jpg",
     "local_photo": "images/283.jpg",
     "raw_text": "📱\n \niPhone 17 Air\n💾\n Xotirasi: \n256 GB\n🔋\n Batareya holati: \n93%\n🎨\n Rangi: \nOq\n📦\n Karobkasi: \nHa\n🔍\n IMEI: \n171025\n💰\n Sotuv narxi: \n860$\n📄\n Bosh to'lovsiz, mudatli to'lov bor \n✅\n📍\n Toshkent shahri: Malika bozor R84\nBuyurtma berish uchun\n👇🏻\n📞\n  +998 94 004 42 14\n📞\n  +998 33 241 24 24\nTelegramdan bog'lanish\n👇🏻\n💬\n \n@oymaoy_admin"
   },
